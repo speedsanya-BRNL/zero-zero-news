@@ -1,28 +1,98 @@
 {
-  "updated": "2026-12-20T06:34:27.348Z",
+  "updated": "2026-12-20T08:33:02.977Z",
   "regions": {
     "world": {
       "ОБЩИЕ": [],
       "ЭКОНОМИКА": [
         {
-          "title": "Рубио назвал Россию в числе ведущих экономик мира",
-          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNZkF6TTFTUXkwSFJYU3B5OE1aQjUyYTkwVkZ2am9uNXgycjRDM0tGQ3RfNEJUeGdpRUdSLXF2UmtmMzdIbnY3enRHdEE5ZHVOXzB2eWlVY3ZRcHBpMXZMcVJLRVBHaUV2a1FmTkprVWo4RGZZWHAwSW1tQkVsTmZEZGh4WFQ?oc=5",
-          "pubDate": "Sun, 20 Dec 2026 06:23:16 GMT",
-          "src": "Ведомости",
+          "title": "2026-й – год, который в спорте сделали старички",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1TMGU2Z2s4WHd0dVpjemQ1MmZRX0dod0lXcmgzQWlYRTFacjBYem9qa2RwZ1FOYzlkcjduZnhOeUdMNDZuY2g5X3N4dk5yUk9TRll2SjdzNkJ4blE?oc=5",
+          "pubDate": "Sun, 20 Dec 2026 08:26:00 GMT",
+          "src": "БО Спорт",
           "thumbnail": ""
         },
         {
-          "title": "Сотрудница почты наладила преступный бизнес на шоколадках и стиральном порошке",
-          "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9nSmdoa3dTSUNoN3QwNWdoWDc1T2ZTdzBnVHVFYWNXSXBUXzMzZlo5VnBTX3lxOXB4UERlMTJPVzJtTnZaYnpN?oc=5",
-          "pubDate": "Sun, 20 Dec 2026 06:04:20 GMT",
-          "src": "Gorod48",
+          "title": "Продажи премиум-авто в РФ в ноябре упали на 33% - БИЗНЕС - Словости",
+          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5BZHFWV0Nhd20xZkhkd2poLVZNbHZPUklMNDB3SEN2c2xrZVhhVVRMTHpjSmR6RHVweTNib0QxTjV0MEVseFdsMG56d3k4d2txQ2NXUnV0cEQ?oc=5",
+          "pubDate": "Sun, 20 Dec 2026 08:16:19 GMT",
+          "src": "bvf.ru",
           "thumbnail": ""
         },
         {
-          "title": "ЕЭК выпустила справочник для экспортеров на рынок Ирана",
-          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOSG5ZTDV4NXRaaTUydWxNc1BvS3czR1poYjBjY1Y3NzRrRHBVblpONW9oM1FpUDdEUWRnZkt5NWlPMGpKYU1CUEU4TzVFTlNSX3d4N3ZUQ2V6SUU3LS1pai1SRHFGcVN3WHZNM1MxNDBocTRoek5uSkFEdUYwZ29oRDBwU3BnUEZqWU1tQjd2MmVrYUk?oc=5",
-          "pubDate": "Sun, 20 Dec 2026 05:53:00 GMT",
+          "title": "ЕАЭС намерен сократить технические барьеры для бизнеса",
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxORjJlLVVrNWZpT0NtMzBxc0w5UXIyME5mNGkyTjJNVS14bno3Y2pGQXNOVElaZTdSUUlTMF9uazJhVFdtenZpZG1kU3RueXFrRlN0eWV2NmJEdlNzUlZHSnpyd2l2R3Y3V3h6RDlTRTFhRXlDby1iSEJ4RFFKc2JudEQyUEdXSTFFRjFURw?oc=5",
+          "pubDate": "Sun, 20 Dec 2026 08:07:00 GMT",
           "src": "DKNews.kz",
+          "thumbnail": ""
+        },
+        {
+          "title": "Китайский десант в американских полях: в 2027 году рынок СЗР ждет большая встряска",
+          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9IOWdfdXpmTXBhZkVMdUM2WTE0UGQ4QTMzakowcklndmpkM0E1QkwyMXM1ejJCa1hQdWxaeWx1T2JFODFKOHktbGIzQW16RldMN3lGc0NMMVF2T3dnRUNLNDJUeHNVcFlQdHVvdkpWNVl2cGZ2VVlGN2xUZw?oc=5",
+          "pubDate": "Sun, 20 Dec 2026 07:41:00 GMT",
+          "src": "Правда.Ру",
+          "thumbnail": ""
+        },
+        {
+          "title": "Егор Ковальчук — о победителях конкурса «Мой добрый бизнес»",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOWDFJOWxWcFF1YVBWekVObjVTMFVfVEdiZ1VuWWdvU0g5TmJRaEloNzFXR3Z3a0U2ZkdiRW05THlXSFBsX2ozVU1DX3dTTzVUd0F1RVFsYkJJUFFzN0hBemNQczF4cW9VMGcwUHRoTFl0elI1WTlHNlJDWmtaNUVCS1pJbVFQaGVoRDVxNEFjam9qUk1BYk1vaXFyZ3RlRjFjTmc?oc=5",
+          "pubDate": "Sun, 20 Dec 2026 07:16:31 GMT",
+          "src": "Восход Сураж 32",
+          "thumbnail": ""
+        },
+        {
+          "title": "Крым и рынок гражданских беспилотников: технологии, кадры и спрос",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9uVlpBNVA2WnNia096dDZLcjlOTXhzd0x2VGs3cnNPZlR4MWJBN3V5VnlITTlyS3htR0I0Mi1VMk5QRzNBR3gtN1VveG1Vbl9BSG9zMnc0dnAyMU5jdDJDTjV0TUdHRkJLczFSN1VnT2VsTWs?oc=5",
+          "pubDate": "Sun, 20 Dec 2026 07:05:30 GMT",
+          "src": "Новости Севастополя",
+          "thumbnail": ""
+        },
+        {
+          "title": "Центр «Мой бизнес» провел «Экскурсию в предпринимательство»",
+          "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE9PdXdmVlNQME5qRlJURUFSbEZTSjhSeTRuQ0JwWEpmNHJCOV9TZzlGY0VQMTlxY3F1d2RxYmE0TkRBYTY5?oc=5",
+          "pubDate": "Sun, 20 Dec 2026 07:03:20 GMT",
+          "src": "Донские вести",
+          "thumbnail": ""
+        },
+        {
+          "title": "Завод из Калужской области повысит эффективность работы",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPV3RfdG1WVTEyNXdMemxEZ18zMy1EZk9pY1VmZFQzcGNlY3Qzc0JQQldSMHNLbHhyd2daeTVWc3Fjam5fcGFfa21iVVFGbWQ5MnBiWlIzdjF0NHZHVVBoV01DYWVkMXY5ZGJBdVlLNFpoRnNpcWxSLVdIMnB1eXV2ZmVLWUFhUVNkX0tZc19pR3haWVNpZlQ0Rkhab2VPYzlYNVVSMHA0bldUQjA?oc=5",
+          "pubDate": "Sun, 20 Dec 2026 07:00:00 GMT",
+          "src": "Национальные проекты России",
+          "thumbnail": ""
+        },
+        {
+          "title": "Пол под ногами больше не твердый: как американская экономика незаметно превратилась в заложника искусственного интеллекта",
+          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFByMmg0c0xnVnJ5UTZkRFVfSzVOeHdZSDc1dkxsbjg0UXF1N2ktai0xRDRORTFmWWFoWk1sQW5veTVZckZuMVZ4YU9iVTN4aFk3ek1UZTVWa0Y1bG1uSmJoV0dsaHMxZ29sRDcweEFydVNnUFdsOEE?oc=5",
+          "pubDate": "Sun, 20 Dec 2026 06:32:00 GMT",
+          "src": "Правда.Ру",
+          "thumbnail": ""
+        },
+        {
+          "title": "Силы ПВО перехватили 488 дронов над регионами России и морями",
+          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBHWlExaFpoOU9fdHdwSEhPX0Q2TmVXeF9hcHFwc0tMT2VsZmFVZlQxenIwR1gxMWpGMEk4cmFfdGFGOXJpd0lQdkh1VUFkd3V4VFp1SkNUb1lhRy1FZFhkRmFCSjY4UQ?oc=5",
+          "pubDate": "Sun, 20 Dec 2026 06:30:19 GMT",
+          "src": "БИЗНЕС ЖУРНАЛ. ЦЕНТР",
+          "thumbnail": ""
+        },
+        {
+          "title": "Тукай вернулся: актер Эмиль Талипов – человек года в культуре Татарстана",
+          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBBNXd2eWRfS2pTME9UU0hMRTlvS2ZNMFhWb2FuS0xQdmlGOFpmeElGS184emZFTXE0Y1BMVE15eGdSaDdNVFhvR1hXcElvVnAwQzVSMjJ1UFTSAVNBVV95cUxPMUdKX1d1R2RRM1lyLVQySHJ1aEo5OUVNZVNxajc3THlpQlYzUFpqNnY1TEMzdzE2YXA0TDJYd2tzMWY0NmJLczdTLUY4WDdXZ1hzcw?oc=5",
+          "pubDate": "Sun, 20 Dec 2026 06:00:00 GMT",
+          "src": "БИЗНЕС Online — Новости Казани",
+          "thumbnail": ""
+        },
+        {
+          "title": "FT: Конгресс США впервые за 65 лет может не принять оборонный бюджет",
+          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9vRlpuZkxHYW95VXU0OHFBNk8tbXp2NkZMZVFCekh4R2dGeENGV3dQa09SLV9xRXA2cFVJTDdwcHozeFhwXzB6RTNkbTdXbzdGNl8yWtIBU0FVX3lxTE83OUk1Z215ODhON0xqTmFCTDZvX0ZNRjZYVlFEX0JNd3lwWHNoSVY1c3A5R1BMQThpNlkyV25QY1FUUk4wcXVpWEdZeDI5M0tIQzJn?oc=5",
+          "pubDate": "Sun, 20 Dec 2026 05:57:00 GMT",
+          "src": "БИЗНЕС Online — Новости Казани",
+          "thumbnail": ""
+        },
+        {
+          "title": "Сотрудница почты наладила преступн��й бизнес на шоколадках и стиральном порошке",
+          "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9nSmdoa3dTSUNoN3QwNWdoWDc1T2ZTdzBnVHVFYWNXSXBUXzMzZlo5VnBTX3lxOXB4UERlMTJPVzJtTnZaYnpN?oc=5",
+          "pubDate": "Sun, 20 Dec 2026 05:46:26 GMT",
+          "src": "Gorod48",
           "thumbnail": ""
         },
         {
@@ -33,187 +103,117 @@
           "thumbnail": ""
         },
         {
-          "title": "Бизнес-ланч «У Яги» и птица с характером: как в Волгограде перезагрузили русские сказки",
-          "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE4wLVUzLV9LSGxUSTE5Wlh0TXlHNkZlU1l3WDJCNEtfRkRSdk9yWHh0RU80U1luZFUyTEFEUFVwRVRtdG1n?oc=5",
-          "pubDate": "Sun, 20 Dec 2026 05:20:00 GMT",
-          "src": "РИАЦ",
-          "thumbnail": ""
-        },
-        {
-          "title": "Российская армия поразила сухогруз и два локомотива с грузами для ВСУ",
-          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9FNE5RMzV1RE56S3FPN29xYi1oM1AxMkpueDlOOURfLVBKcDdwRzR3X2dHdmcwRzBwd1R0NmNtSlVUckFjZjdBaHU2MTdMU3V1aWRUVtIBU0FVX3lxTFAzaWVsUEl0SGRoQWIzZFZweVlocElYY0FKbk9KQkE2X0llZjJGaC1la1lub1FVa2tyUjRYUGZOeUkwWU1LUkhndzlhRE5Wb3VDNHhV?oc=5",
-          "pubDate": "Sun, 20 Dec 2026 05:18:00 GMT",
+          "title": "Продали корону – потеряли лицо: скандал с «Красавицей Азербайджана» дошел до парламента",
+          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9FalIyMjJ5MGlQRFBKN09kTUMzNVRWSnBaOEZ1Y2pIeHZiTTlFVFgwdjlDLTVPVnlfRl94eDd5YldFZ1IzdUFsM0RkUGRCcnNyalpWOEduOHPSAVNBVV95cUxQaUNsdXR0Ymw3dGpMbmJGVXBpbDA0b0twN0lkLUdfV1B1VUpFeVZvNldMWkdDR3RCZFVHYV8yOXlqT1h0OVJTSlFfZkZPQjJVQVFRcw?oc=5",
+          "pubDate": "Sun, 20 Dec 2026 05:35:00 GMT",
           "src": "БИЗНЕС Online — Новости Казани",
-          "thumbnail": ""
-        },
-        {
-          "title": "Предпринимателям Башкирии напомнили о платформе «ПОС Бизнес»",
-          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPSG5IcWdmWTRtWjliREhWbXlZbEJsOFhsYzY2OG1xa1dJV1N0c2ZCbzVFcXJ6WlZFREE2YktIWGs2N3NuU056dGotMV8tYVVFazcyV0RtbU9GSEh0YmpZTkNBNWtzbC1mTGZNZFRyNlF0eWJWUnRaT01NbHFKYVl2c1FnYzZZSXlEaF9zNXplVmc2R3UxZDFnMzU3bGZ0bnBmQXR1MUNrTUFnUTFHd1VYWVctaw?oc=5",
-          "pubDate": "Sun, 20 Dec 2026 05:15:00 GMT",
-          "src": "Resbash.ru",
-          "thumbnail": ""
-        },
-        {
-          "title": "Проверок бизнеса меньше, штрафов больше: что изменилось в России",
-          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9BUjk4WmRDWlpuTVhHSjdSQzlIcG5sUGF1aHpjOU1BOVh6MTdoNi1EaUVmc0F6MlQxUjBjcThCSDRFTlFsZmkxeEhBYU5ZLXFyR0J4c3NlaC1pY2dMaEY2NFVoakpDVldhVndHdlBIdzlrSFpWSWxJ?oc=5",
-          "pubDate": "Sun, 20 Dec 2026 05:10:21 GMT",
-          "src": "Новости Севастополя",
-          "thumbnail": ""
-        },
-        {
-          "title": "Четверть миллиона за начало карьеры: как Крым привлекает молодых аграриев",
-          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOR2lNcXA4THN4X2xockdSb1ZUdkU4OTRRVnBxYlhKRy1PQmc3Q21pSEowOU9KR2RBdjhFdDVETmJvUjFEUkNycEZmZ0V1dzlxX3l2OFZXeXc1VENPbVVaSDNYZzl4VjdnRHFyY0hnZGQyekVaT2w5V2NQa0ZwamR3Wk9nRVVmSnNtc0hjSTZiYmQwS2ZkZmFiUFlYcw?oc=5",
-          "pubDate": "Sun, 20 Dec 2026 05:03:46 GMT",
-          "src": "ruinformer.com",
-          "thumbnail": ""
-        },
-        {
-          "title": "Эксперт объяснил, как встроенное кредитование повлияет на малый и средний бизнес в 2027 году",
-          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1vcll0REs3TC1WbHdTUmRiUXV4WnBkQnh0cXQtVWx3Yzg1U2g2YjhjRFY2LUNGcVhCZFdvbGJjenpxMWU2VTdIeVR2N09JOWNsNUE4MGplMmRoeWlDOTl4NEtnbzBPb1l4LVhtNjBDLUhOY1Nr0gF0QVVfeXFMTW9yWXRESzdMLVZsd1NSZGJRdXhacGRCeHRxdC1VbHdjODVTaDZiOGNEVjYtQ0ZxWEJkV29sYmN6enExZTZVN0h5VHY3T0k5Y2w1QTgwamUyZGh5aUM5OXg0S2dvME9vWXgtWG02MEMtSE5jU2s?oc=5",
-          "pubDate": "Sun, 20 Dec 2026 05:00:04 GMT",
-          "src": "Газета",
-          "thumbnail": ""
-        },
-        {
-          "title": "«Волна» и «Азия-Плюс»: когда бизнес и медиа развиваются вместе",
-          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQZmxyRXhKWG80aXpUTkdWc3RHNlN1akh2bW5pcWk4Ml9UVzhxRUJPRDk3SGJMRXRYUjcxUUFOZVdHcjlkNjlBZUdEWHNQXzZvQjR2T0JwZnhLS2JhbXhtdnBJdi1WR1lxVk9Jck1BM0NsblpOVUNFX1RFM2dWY2hYQV84Rmp1Vnp4Rno1QzUwb1k0S1ZLQ2ROTXNHdw?oc=5",
-          "pubDate": "Sun, 20 Dec 2026 05:00:00 GMT",
-          "src": "Азия-Плюс",
-          "thumbnail": ""
-        },
-        {
-          "title": "Рынок долевого строительства на Брянщине вырос на 15% за год",
-          "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1ESEtQUmJ2UHFvLUtmS2tlbmozeEE1aU16dVJFcFBsMWlsX1c4VHlHVDNQUDBvdWZSeEhmMF81NVBHdm5fWkZqLVl0MGh0Qnc?oc=5",
-          "pubDate": "Sun, 20 Dec 2026 04:51:11 GMT",
-          "src": "Брянская Губерния",
-          "thumbnail": ""
-        },
-        {
-          "title": "Банк ПСБ и Фонд «Мой Бизнес» договорились о поддержке предпринимателей Югры",
-          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBkLUFoMmJzZXdkd1JtYjVxVTlWaTQtS1FCT25ka2JMbmVCY0ZPUWJiRnBNQWI3aXJrTGlUaW9UVlpuWXBiQ05wdEh1R3NVZVU5NUtEcTFnS2lyUklmNFlSWGVldGctSlVKXzBvdHIzZlRoTEd3?oc=5",
-          "pubDate": "Sun, 20 Dec 2026 04:50:31 GMT",
-          "src": "BanksToday",
-          "thumbnail": ""
-        },
-        {
-          "title": "Экономика России в рамках истории, рассуждения.... Статистика....",
-          "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1DWEpFZmFBWlpGckN0NlBTYmU3YzRTNDVHTHJSdTFsWWw2Z3l4aWxfSGlOdDllTDRoR1d6X3lGdVBFWmV5NVNkZllKN2IzZw?oc=5",
-          "pubDate": "Sun, 20 Dec 2026 04:34:49 GMT",
-          "src": "Smart-Lab",
-          "thumbnail": ""
-        },
-        {
-          "title": "НАТО призывает крупный бизнес готовиться к войне",
-          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBQTE1ZZFFLMkUzaWtMZXZjcXJEOG1tX1c4QVNxMlJEcjNhZ0VrR1pCT3JzYjRISENSNlhTUlN2dnMwcERxV1RiWi1sRnBaNnVXM09lanliRmNCd0FrSEZHY3gtazlDQQ?oc=5",
-          "pubDate": "Sun, 20 Dec 2026 04:33:51 GMT",
-          "src": "БИЗНЕС ЖУРНАЛ. ЦЕНТР",
           "thumbnail": ""
         }
       ],
       "КРИМИНАЛ": [
         {
-          "title": "Число пострадавших в ДТП с автобусом под Белгородом выросло",
-          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQN0tiak5ZY3ZnQU1idWQzVjlHMmNqbXdQRzB6MG93RXIxcnZoVHRjZjl3NjI1Q00xcFJsVEtUMlVkQW9pMmdOUzZHLWc5SlQtbVFudU9kR1VHa29iNEJKZ0l1UVZUdU1ra1hORUprMDlWY0Y2SWJ2NGJTSjFOUDB4ekxSMzFONl9XV1FBdXV30gGTAUFVX3lxTE16dE52SkdzQkJLdm5Eb2x3bVExM0hGbnhVbzIwV3RJNWhuMF94RGJ5M1ctdnlLX25GSWVpcXJfazBYRWN0MkJxZ3pud29aRjdVTjJMLXgzTjVPZkVaUjZMTWFJZkd4d05jcVV6eHBKZDhFU0R2Z1FxdkVVeTVHdXREVWRMcHRUb1V0QjViUG43V1gtVQ?oc=5",
-          "pubDate": "Sun, 20 Dec 2026 06:23:00 GMT",
+          "title": "Женщина погибла в лобовом ��ТП под Нижним Новгородом",
+          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNaXk3Smd0VnR6SDRfY3VxU1JxZ2J6QWZ2enZmN2pmcTJoQlVsODVnaFVkQkFUeURHR2xYbWcwZW5xN3JzT2UwOVh0M0V5Snd0T09qWExCc1hKRVRVRGhYOEZ2SWJZVkQwV3NpZ1BnbWdjcDNGaVZoZ1phWkR0ajBEc1pLMA?oc=5",
+          "pubDate": "Sun, 20 Dec 2026 08:26:37 GMT",
+          "src": "Говорит Нижний Новгород",
+          "thumbnail": ""
+        },
+        {
+          "title": "ДТП на подъезде к Орлу: столкнулись Genesis и «Лада», водитель отечественной машины госпитализирован - Происшествия в Орле",
+          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQZzdsQnFfSVhBWVNyaWlHa1RFM0ZsNzRIZktPMmNsV3VuVEFMMTBYTVFPVFJPdHdqZkdSb0hxazFaczJZX0QtTXhsZS00RGVSUnU4YXBtOTVzU2hrSWJJckJaZGNjSXB0Yk9nZ3RBaFRHY0JXTVBNdElfelI2RFFSS2dhVDNCX2syNi1qa0ttbllXbWprX0UxUFEtYjVzYy1Bbm9tT1NvMWxMQ2VtSXFqSXJDMUMxNnJNeEp6Mk9DczdTd21mS0QwVm5FUXk?oc=5",
+          "pubDate": "Sun, 20 Dec 2026 08:19:39 GMT",
+          "src": "сегодня",
+          "thumbnail": ""
+        },
+        {
+          "title": "Полиция задержала в Нижнем Новгороде 22-летнего вора из сормовского магазина",
+          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQMEZlUndGUlNna1hmandhSzBVcTFBWmdWd3g4bGFqeFY5Y2E0UEVyWm1PTkZERk1iN0E5QXJRN0tXZ2VWTzZCRFN5eG4yZVB0SzZ5MURYQnNjTUtjOWpGcUk4WHFEZ2Y4TnBueXhScFBULWZPQkFTRlRPSTBETGdTdHhfVXd6REFoMmdIaEZCSkxYcjBqM3ZNdWF0bEExbVF6MElMWUZtTUhRRUlOOW5zMEJmenRqZGR5SzllUTJtajkzYjlNYk1pSVdpblk?oc=5",
+          "pubDate": "Sun, 20 Dec 2026 08:13:34 GMT",
+          "src": "Открытый Нижний",
+          "thumbnail": ""
+        },
+        {
+          "title": "Двое пострадали в ДТП на автодороге «Майкоп - Туапсе»: подробности столкновения",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNWDRSM2ZGelhCMExLOFdXS3RyT0M4bl9TcnBuZXlHSHhYOHI5MXQxVjZHM25zUllaSHlxd0xHU3paWlo5QmQ4X0c1Nlo0RzZVRjc2dzBRNTFkNXhreXRoX1VNYU9RYWtLbzRfbVNfTWlLcldrUkFGMnhpN2txSkt3dnI0cHZiVXMzWjQ2Ml9DcnJ3UG5zWld2eW95a3FJZXZYQlJBUGNRd2lSWnhk?oc=5",
+          "pubDate": "Sun, 20 Dec 2026 08:04:00 GMT",
+          "src": "За рулем Кубань",
+          "thumbnail": ""
+        },
+        {
+          "title": "Два человека пострадали в ДТП на «Золотом кольце» в Тверской области",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPWlhVZV9hWEVmeTViclRiRktnN1Q2QUVTaWY2UmxRaVpTcklxX29VbE5VNGxBYVVqQUJIb01HRG1zSGR2S1ZtUUZ4TEg1UUhOUzdOTlB0RHNLVGlmNjM1ZTFvYjdwMk9jajJqaWpSeTVUeFZnYVVqWWFaZ2x0MjFpMG9TX1FRbnYzaXg3MEZtSVJNR0J2RWZ0bmFZS3o0TnFtZ0E?oc=5",
+          "pubDate": "Sun, 20 Dec 2026 08:01:25 GMT",
+          "src": "Твериград",
+          "thumbnail": ""
+        },
+        {
+          "title": "Амурский суд расторг сделку по квартире из‑за недоплаты",
+          "link": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTFBKa2VlUEtOT3VoUWJnZ2FldmwyTDNRcGQxVUpmSThvcUhOSlY2LXdSdmJuM0FkaTRJVTA1X0s2ZjhiYzQ?oc=5",
+          "pubDate": "Sun, 20 Dec 2026 08:00:59 GMT",
+          "src": "ХабИнфо",
+          "thumbnail": ""
+        },
+        {
+          "title": "Суд обязал обеспечить ульяновского студента-сироту жильем - Улпресса",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNTnlmTjRCVVdqQU1BcXNyQXgzdmxMcFlTckQtazZXSFl5c2ttMGhXUE1sZWJPS0lxU1VPVkdodVFwUmNSMW1MZlhJLW5rYU1QaWt1X0duNmlNRWx6d1Zzc0ZobFJuRUhfMWtDVHp4TVZEbWZaN2Jyd0luTjNzWXhZc0dVMXhCeXpTTjRXUzh1S3pFdXVf0gGcAUFVX3lxTE5KVkEyR1ZYSTRKNnFhSnFfQ2FnNThhb05GMUZyMENUNzQ0c0dRMEdFcUFVaTRWZWJkMXVhejQya21rWFZaU08xdXZITlJQNVFFdld4Z0lIUmotQ0wzdmw2Qmx5YU9ZMjJIMGp2eDFfVlVtZXhxSFdiNllJX250aUE4N1RPdEZsc1A2RVFQbUdNNF93QUltUWNmU19hSw?oc=5",
+          "pubDate": "Sun, 20 Dec 2026 07:57:02 GMT",
+          "src": "все новости Ульяновска",
+          "thumbnail": ""
+        },
+        {
+          "title": "Полиция проверяет информацию об угрозах ножом в нижегородском супермаркете",
+          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPbzBXOFJub1laUDFFUW1lNW5YNHQ1bkFXZlFQcFJnQ0txdHZCOTVqSjd2b1QtSlVxOUJEOFNaMnZmTm11Rmg2ZGFBNjBCX2luRWZSeFFMOFhlT0JBa3FiOHhTbVFFRmVUMnBmWTZqVUxvUVI5VV9mUEdlZFlqdlpvcVZKUzlnR3dUQWlWRm9KZnBpX2d5LXpkaTFXeERJQlFKYk44dmZpNDZiekhENmZvdk9FclpZNWNscldv?oc=5",
+          "pubDate": "Sun, 20 Dec 2026 07:49:00 GMT",
+          "src": "Новости Нижнего Новгорода сегодня — В городе N",
+          "thumbnail": ""
+        },
+        {
+          "title": "Лобовое ДТП унесло жизнь водителя под Волгоградом - Городские вести»",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQS0VVeHIyQ0E3X1FSMFZvNVVrMzhPb1JxS19DZEc3M3ludmM3ZmRmUmtxN1BqTkpWRll0eXFHbmNkdDRmNUtyeTRQUi16eC1LZW5lRjBXdkx1OUNESGFtVVJ4VWNvNnJCMzNOU2VWM1M2WmQyYWxvWEltdFJvNXVMZ3czRkVrNlZXZm03X0xuQ1dEUUhkQU1F?oc=5",
+          "pubDate": "Sun, 20 Dec 2026 07:40:33 GMT",
+          "src": "Волгоград",
+          "thumbnail": ""
+        },
+        {
+          "title": "Возле Кургана из-за ДТП ограничили движение на федеральной трассе",
+          "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE00d3BqNHlCSHZkaUloQkY3ZEx4WE5ScHhQZExCeE9oMGdVYy1UanF4NHFJM2tHOC12WnBpVFRKUEtxSU96NC1j?oc=5",
+          "pubDate": "Sun, 20 Dec 2026 07:32:00 GMT",
+          "src": "URA.RU",
+          "thumbnail": ""
+        },
+        {
+          "title": "Чернокожие водители добились послаблений через Верховный суд Канады",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQNV84N2pSaTlOXzA4SDlFdTNIZ0hVMGxPUm5ya1V2NEtJa1ViVXhBTG83eGRxR2tPUTlYblRQellqX0xWdktCLWFheFVEV2pteEkzdlotVVJfcjJpWndfSTVtZXFuRnB3LU9YeE1RM2NKS2VQQWZrbkc2TjF6QjFCWmlxdVMya0Y5NlNvb29QamtzQdIBlwFBVV95cUxOcHNfN2JReGFrZkZ4Wnp5cVgwaVp4MUE5MERoV3pMenFyTVFIUnptRUxZbFBIb25IN2RRRTNGOVJBN3VlN0k0eTVZQ0k4ZHZUcjBtS2psbmZqelVxcDBzcHJfQnl0eV9UYUJOTFlvY09LTmdTLUtZXy14SG5YTnlkUW9FTk81U3hjY2ZXaE9tWVhsazkwUHhv?oc=5",
+          "pubDate": "Sun, 20 Dec 2026 07:28:00 GMT",
           "src": "NEWS.ru",
           "thumbnail": ""
         },
         {
-          "title": "Пассажирский автобус попал в ДТП в Шелеховском районе",
-          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOeEJWNnI1MkJhMU9xZkVTbjRvam9sWDg0cmdXcXZXVzhqTFpPWk40b1FvczJRREozTW5RMHZWMDRwd014dUotb2FNb1lDcllKS2ZBa25rMGhKQnpoQlp5UnpZaEFZR1FSY2x4anhoaFFJN25hbjJweTRqN3hTTkRNY1AzeTIxTGtub2VLQTdB?oc=5",
-          "pubDate": "Sun, 20 Dec 2026 06:20:55 GMT",
-          "src": "Иркутск Сегодня",
+          "title": "Тройное ДТП произошло в центре Ставрополя",
+          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1xUUE2OFlfN3dUdXh0TGhKSTBXR2hJcjhxd1Z4Mkt4T09VeHBubDhxd2U4U1lTZzlDSnFQaDdMZkZNLXU4WWhnOUpkTTB1MHN3VllFbmltUnNwY01wYms5dkJMenJsUG4wU3RQMG1IcjV4M0dFYWx4eEhaaw?oc=5",
+          "pubDate": "Sun, 20 Dec 2026 07:08:32 GMT",
+          "src": "Новости Ставрополя и Ставропольского края",
           "thumbnail": ""
         },
         {
-          "title": "Легковушка устроила смертельное ДТП с автобусом",
-          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9IYldPSHVwME9aT3Qwbkwxby1ZQnB2SHBySGZDZVdySElaeERFVTRBTDVTS1EtNFdOY2FWRGpKRk02NHgxYUI5QlpYM0tjTng0dnN4LV94QTdjdkpUUTRLbjZQb2J5ZUZXbElmWTA4T1VVRnZtYW5DZTF30gF_QVVfeXFMTzRBNkZQSm1qb1Y2NDRfSEliUGxWQWFieTR0ZHZOU3F2RjdxZU14bS00Rk9FUFVYSk1kaWJ5SExmX19DNEkwRS0zdWEtaDZTTXdqZzZWTE1VVUlNOFhLZ2hpekNieDJ2ZlVrTEJXNVJqMlBVZzJ4OEwxSElveloxMA?oc=5",
-          "pubDate": "Sun, 20 Dec 2026 06:20:00 GMT",
-          "src": "NEWS.ru",
+          "title": "В Тель-Авиве полиция разогнала антиправительственную акцию после перекрытия шоссе",
+          "link": "https://news.google.com/rss/articles/CBMirgVBVV95cUxNZUpEWGsyUEI1T2pLU0hYRzUyU0NQelk2S09SdzNwWmlaRFRtaWg5UUkwM0MwbFR6VjZUTkNzMlVPaTQ4Q2U4bDJ5RFZfM1o1V1NHTUk3WWZQVUxmNXNuUXF1dzBvZ2R5TS00aE9VR2JmS0luNlRsSGZSNFFyR0VfUjhyV0ZySE1kbWt2TUo4X2lwN2laTmhFNHNfUE84eHE5SlI3QVRPa1ZhblVFUjNpMmFJNWdUUlY0VjU2NXJkejd1a1Jya2gyR1UySlF0bUt6SXM5Q1hCQ1NrV01mT0Rab2lLSTN2Z1JHUFlnT0tBbUw5eWtIMWFjUUVOejhOX0F4bzhrVll4dU5MWnlqQjBIWUIzSXczMVVZMEE2RHpYb3ROdzBiY2c5bXJ3bmlGS25YTVVZelA2Sk5OaU9wTTNsQkd1QVRUZHFwQVgyVTFpbmtiMGhSLU52YlE4ck5XNTA2bUl4MVhvaWZWTUhoU1cwTl82YkJzWnNkanIzLXVvYmljSm1KYVN6ZDJ3RVhFbzhwQXFQYUItUUlrNXNJc1A0aUs5N2RhcDhPLVlLeG5OOUpVNTdLMExqdzRXbjN3eHhVT19GV2dLOTdrd3plX3ZRcnZjQnFlR0Nyb0I2WHgtdXNSM1J2amZZbjkxYS1aOXZzX0dNSlR6OVU2Y2Q5X3pWVjVuX1pHMElUc2VzT1FOYTB0N1ZRazliVS1mRFN3aUJGZGxUcTJqclNBX0Y1blFzcXg3RDN5Ylc1UlBCNUQ0b0FZVVg2eXBwQ2doeG5QYkVwUkU2Z2ZBZmFaOW9SckNRdHhELTZnekJqQV90OXp4dy1pVXBVUXFlNTcySUhNR3VYT0kxY3BpZFBWdzQycnM5dnNVLXdxaDYxTk5JR1FsT25waVdEVDYzNkg3RzVzUQ?oc=5",
+          "pubDate": "Sun, 20 Dec 2026 07:07:10 GMT",
+          "src": "Anadolu Ajansı",
           "thumbnail": ""
         },
         {
-          "title": "В Глазове суд назначил обязательные работы мужчине, получившему интимные услуги несовершеннолетней",
-          "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBaMDZFZm5uWVRzS1kyQklrU3c2NV9pZEtISG5kVFhrLVV3VUR3ZEhXUXhyczFpQzgwRkFrQldld29EYWE1SXc?oc=5",
-          "pubDate": "Sun, 20 Dec 2026 06:12:10 GMT",
-          "src": "Жизнь Глазова",
+          "title": "Два человека пострадали в ДТП на трассе Майкоп – Туапсе 20.12.2026",
+          "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5HVFpsalN1ZGdCXzRFMURudVVFX29XNmY5QjNXZGdkQmtHdk1fN1RCaHcxTWticUdEOTNQZ3NwSFRaSUQta1U3UA?oc=5",
+          "pubDate": "Sun, 20 Dec 2026 07:01:00 GMT",
+          "src": "Юг Times",
           "thumbnail": ""
         },
         {
-          "title": "В Башкирии в ДТП на трассе погибли 4 человека",
-          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQbTJuZDROT0VNb3IxUTlVZHhlbU1KUnFBYkp0TUhrellzWjRKSk5pcEZobkZfbkpiZUo3R2JIVE5CZ2hXWlhxeWJkbXpaMHo5WmgzeUNibFJZUEg5a3B1MlB5THR3MUJLb1haal94OEhQYndNc2tKYVg0c2l4eDVaYnlVRWkteTdlR0xLUTVzMmFRXzhYSndBQ3UzaVF2X2NRNnRpaU1R?oc=5",
-          "pubDate": "Sun, 20 Dec 2026 06:03:00 GMT",
-          "src": "Панорама Башкортостана",
-          "thumbnail": ""
-        },
-        {
-          "title": "Звукорежиссер группы «Марсель» и его жена погибли в страшном ДТП на костромской трассе",
-          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPN3puOWFwNXVlbkd6Znh6Zmw3S1FpRzlhZXBodnVjUzM5VFM4UU5GbEFkaFRZcUFhNHpnYi1TOTJrcmt2OFB6eVNlWGFLSU5KMDhTYm9lYVFrOFNBUlkxZzNtaHNTYm1hcUlKWndzcTVjdXZ6UTRvLWlnQ3dhcWlheUFrTkV5TUlvQXlMVmxVUW5xQ0pkWXNtMlNoVVd5Y0FBQkNzYTk2bFYycFZRbUNSMnVrSmlJdzZFNDJxSGg4VXdMODA?oc=5",
-          "pubDate": "Sun, 20 Dec 2026 06:00:00 GMT",
-          "src": "TOP24 • Кострома",
-          "thumbnail": ""
-        },
-        {
-          "title": "В Волгоградской области бесправник погиб в лобовом ДТП",
-          "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE03TkItSS1QOTlGOE96RHVvVkpMMVBYMG8wM3p5VWItajRWZ0tYRWxoY2NPRWI0ME80VEs4WG1lb2c1ekIw?oc=5",
-          "pubDate": "Sun, 20 Dec 2026 05:53:00 GMT",
-          "src": "РИАЦ",
-          "thumbnail": ""
-        },
-        {
-          "title": "В ночном ДТП погиб 55-летний водитель из Нижнетавдинского округа",
-          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxORjFFQXFEQkUxTkw4SldHVWZUUXJmS2ZjbVJCeEZ0dHB4TGlGaHdFS2xnWkFXZ2pmRExXU2swNVlRUERDLVNJdDlMM1BnZWdQOW1IOFYtbGNaTUZSWTh2RnhablZzakRDSWx3dTlhZ2lDZEpDTmxTTGx2SXVUTFh4VDJGSkxNQjdXSjJ0TVdqck5VTWlEaV81Tl9QazdBR3pTbWYwYUZGNGRtN3JFT2oyd0NTbw?oc=5",
-          "pubDate": "Sun, 20 Dec 2026 05:51:28 GMT",
-          "src": "Вслух.ru",
-          "thumbnail": ""
-        },
-        {
-          "title": "В центре Таганрога произошло ДТП с участием скорой помощи",
-          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNdVVOd1oyR1FYQXByYXNsb1dmbXozb2NCblQ0amZBNlFkV3dsUFlQb0tVY1NkN2stMzE2akxGV2hpOVdoaU9ZLW84dHA4MF9wNFRXdGhZVFM1Mm5NcGFUT25XVHdIWG9DcDMzMFVQaGFfdzU4NnJNSS16RlhCN2J4MFJuVWt1M3duWjJOSXdGXzZYT25wS0M3a0tLdjA3eGdBM0lpU0R5dDhUaXc?oc=5",
-          "pubDate": "Sun, 20 Dec 2026 05:36:16 GMT",
-          "src": "Privet-Rostov.ru",
-          "thumbnail": ""
-        },
-        {
-          "title": "Массовую сходку подростков-руферов сорвала полиция Сургута",
-          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPcnhibTdyMVpEWVcySC1uWktNNVhhZUtGc3poZGZhT2xjVkJWVDdfVVlmZ1JlVWtnMHlBN2NLMGV2V001VkxMQ2FVWGd4MG5udzQtR1dUc1NSbmQ4NnNkSzcxd2VadzloQ3RDc1F1WHJjRThDVFAtekY2S0JzRDFxOVVfdGt5Y1daN0d6U29Kc1V0aVU?oc=5",
-          "pubDate": "Sun, 20 Dec 2026 05:27:00 GMT",
-          "src": "Югорский снегирь",
-          "thumbnail": ""
-        },
-        {
-          "title": "Автоледи уснула за рулём и устроила ДТП в Приморье",
-          "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5xd1F2bjhsQ1BuVDNNcVZFVFZNd2pzM0lLVXJYVVVxYXNUc2RwdW12UlM3ZDE5S1RwUWpwVzNYUnJDNE90Vk84a0s2MA?oc=5",
-          "pubDate": "Sun, 20 Dec 2026 05:25:20 GMT",
-          "src": "primpress.ru",
-          "thumbnail": ""
-        },
-        {
-          "title": "В Лесосибирске суд обязал Социальный фонд выплатить пособие супруге участника СВО",
-          "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1wME9NSE91Yy11enBjZ1BuTlF3WERwaFlOQkxyWUpSZm5tQjFNTkhTU3V5ekZGd1JIVGlaV2hmSk56RWl2WE02SThsTEZOQdIBU0FVX3lxTE5UanlhcDZXbkpJZ1NsUE1pWHlQR20zX2gxVjh4dzhpOTVOTnhpeDItVEdUaVZSNUEwUWtSYzVETTdLNkVNelJOeER2RmhIc0JfWW1N?oc=5",
-          "pubDate": "Sun, 20 Dec 2026 05:20:26 GMT",
-          "src": "Красраб!",
-          "thumbnail": ""
-        },
-        {
-          "title": "На перекрёстке в Таганроге участниками ДТП стали скорая помощь и легковой автомобиль",
-          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQaXItTmZuOW9MeElpMk9hZ1FRcUsxTkxHM202aHMtQzFwS01mSmhSbHJoNno4NWxxQjhiWF95UnQxOEZZVFVEZE94UGZQd2dqYVlKckFhNm83ZzdKTEUyTTFiUURVX29RZ2dGQWszam12V0tOdzdlUy11elBPRHlVYUxBVzZKNkFiN1VFR0RPLTZtU2tCa21iai10eWFabXhsSUpJQUxSeUNkc2ZMZlpjMUtn?oc=5",
-          "pubDate": "Sun, 20 Dec 2026 05:20:23 GMT",
-          "src": "газета Таганрогская правда",
-          "thumbnail": ""
-        },
-        {
-          "title": "«Полный автопилот» оказался не таким уж полным. Суд встал на сторону обвинителей",
-          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNWTB5TkdQWTN4aWxhcVBjcW8zempCM0Y0cHJaQ3k2QTFKQThkMkpGa0VkZDhZWU1tQzA4WkU3YklKYzhmMVlKLXVCN2U1c3FiM05BMWFiam1hYlRLUjZnVko0amE3OEp2OU9lMGJpdjVuaEhfNDFLMnUxVFlLTjNKZjFpUkFWZTh3MzNaUzBpUGx4by1kN3UxWWlaVS00akJaeC10Z3Z4YW5FMXgxalhHai10NDdCMkQzVVhvQ9IBwgFBVV95cUxQOGN5LVIyX2laY01tNzFLeTlIcTV4WW56a3RadnhUUkZGbzdnLU5NVV9iWENiLS0tUkFqdllEemVhTEIzaG9BTDU2NHMyVG43dnVHOFZ1TUc2UHB4Z19KazROZTdabi1OWHVtZWFhS3h6NWx6UmszT1dNUHo2bEJreHVGVG1FcmJjalpJSTZFa19LSkV1aWJmZkxmX3hoQ09lTUtNckM2U1I4VmlvZkU1b3FpYmdSQ2xmeVNkQllIdklGZw?oc=5",
-          "pubDate": "Sun, 20 Dec 2026 05:16:00 GMT",
-          "src": "iXBT.com",
-          "thumbnail": ""
-        },
-        {
-          "title": "От удара «Лада» стала похожа на консервную банку: подробности смертельной аварии на тюменской трассе",
-          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9WX0lkbUhzQTF3TDI4eVZPN2tvblFkblhvMHhodGFWSWRLWWJQbHd3RG52NGdYTzRyeXdBMUU1UFliV2FZMnB4NG43UFhVUnlKV0dqaHNQYXZvVmRKSUE?oc=5",
-          "pubDate": "Sun, 20 Dec 2026 05:14:00 GMT",
-          "src": "72.ру",
+          "title": "Полиция выявила организаторов незаконной миграции в Выборгском районе Петербурга",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBIWXNpb1lpcUE3LXdycnlaeHJqQ2x4QVJ2bmNFeUl3UXpkcjlZZUQzay1ZRWFnU2I5dXlVVXlaM2FWbTNqWW9Ra0lHeHVXb1JWUUxNZE82RjJkREEwT1l4bEpSYllYRkZM?oc=5",
+          "pubDate": "Sun, 20 Dec 2026 06:53:41 GMT",
+          "src": "Newsroom24",
           "thumbnail": ""
         }
       ]
@@ -221,6 +221,27 @@
     "usa": {
       "ОБЩИЕ": [],
       "ЭКОНОМИКА": [
+        {
+          "title": "Money Pours Into U.S. ETFs ... A $2 Trillion “Tidal Wave” This Year",
+          "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9ua2ppSW5zTWlkSWRvMWtjWFREUTlDeUJzd2syNzBuMXFBUHgxSmhSUEgxeTlIOW55RXoxdUhqRjl6bUJGY19zak5JQjlmdnM?oc=5",
+          "pubDate": "Sun, 20 Dec 2026 07:54:02 GMT",
+          "src": "매일경제",
+          "thumbnail": ""
+        },
+        {
+          "title": "Stock market outlook for upcoming week Dec 21-25: US inflation data to FII flows - 5 factors to dictate Sensex, Nifty",
+          "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxOempJWkMyVWNuaGdROE8tQ093V1RwcXlVTHZpanFydnNmNUJrc04zYzlMMVEyYjlCOEhycWttcjRpdkF2SkRyUlVQak9VNjFhcVZLcWhaVTVvUnE1bXdHdGZyM0RfQmR6TlpTdzk1ZjhuTHZhTFVEaEE3ekRHU19BN3k1SUhCVlZIcUYwRkNiYnRzNmktekl5endMLTZzT1ZUNVZVcUdweHR0TFJXY0QtWjNvN3laTDFBdUJNOUhuTGYzd2I2OEc5cF9jek5Xd1dQbUdMWXZ4YTdTM2duT3VJbkw5RnpTX2pZSmg5YURWanBtel9ZY2x6T3lZNGpUMW9rdjZUc1hmMWFub3RUZnlnX9IBlgJBVV95cUxPVnVHVGZzY09LcHdKQkJzaC1zaWNhd25ydUc2SFhjZTZBNlhhbm9VNTZMVDdIQk1vU2lKUE5ZRDU0TGNmRWpQNy1RMTktNy1hT3lrRUs2VjhmdzVvdDZ6VGxqSVBxbk9YaDhTcEhtQUExV0sxR0JrYjVqM0VLTUxDRUpETjQ1SmpONENGWXpsbjVPMTZxTExGSFZUWF9LMVlhYW8tcUtoTkxJWi1Ga1RueXl2ejlhZ3VFZERPTmszNzFXSnBpb2U4YmdDbnlSbEY2SDE5ZlEzZC0zaTA0N3NucTktejdIWnY5QjlmbURXcTR0N1VFd0hwQUxpdF9sVGRoN2VkbzNQYkFsTkRqVG95aTg3ZGtMUQ?oc=5",
+          "pubDate": "Sun, 20 Dec 2026 07:38:37 GMT",
+          "src": "Livemint",
+          "thumbnail": ""
+        },
+        {
+          "title": "Global rate decisions, crude oil, US inflation data likely to steer markets next week",
+          "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPb29CSEdxT2gwTHhDUmJ2UDFoelJFajZpSWZtUXMyeFlkR0RjLXVhcW43dHNuZUU5bDZoQ0tpNm5QRkFIRS1vTl90SmFqUnJ5WVAzRng5TzR3ZUkyU2hWTy1oMU95UUlBS2R5ajdLaUNYWExhN25LYjlQSENocmczWVU4TzdpT2tpbTVCTkVKT0RLU0pnUlozeTdXTUtwQXZPUl9HZF83bzRBVlNIWHZRQTBOX0h3d2ZYN2JDVXZvOE9kQVdUZmFJZ0ctQThMb0pHSzRQWlMweUNWWU4w0gHiAUFVX3lxTE5rVVVibnJ5WWFrd184VFN2Mk1WVjNfOEdUbnF0LVlNTTF0Q2l1QW1TR19Tb0ZUV0p4aEVkVWQ1OUE1clcyRm1RNE1WalppMjdobDZZdWhMR0VCczJLLU5nMGxTdVM2V0xrWGxtWFF3UWRRRlhmYzJ4cjVDTnpLdldaM0FVSzBLZVBmaUJyYlRaeEs4aDBjOUtTLXJwUi0tOGlRbThqakdZWTRsMnRlblYyMENVckM3Wk4zZ09qWGZJM3gtVzdUR2FMby1QdU0ybWg0eXlvYmQwaEVVVGh3Ykw3dGc?oc=5",
+          "pubDate": "Sun, 20 Dec 2026 07:09:22 GMT",
+          "src": "bfsi.economictimes.indiatimes.com",
+          "thumbnail": ""
+        },
         {
           "title": "Tech Hit a Record 35.8% of US Business Investment in Q3",
           "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQU1RuV3phYVBOQkhzWUM4TWluYTJTeTNvWjg0SnEtSmtoX29nVTRXLVotTlpybXVKeTFBbHNGQU4yeVFKOXphYTREaTBXZ2p1UzI4MGZsdDhGTFIzMy1LRTFWZGZiNE1OYzVzekl0aDZ1SkxfTGpDZkJzZzJwOVFLVS15UHFyVmVmS1E?oc=5",
@@ -257,9 +278,9 @@
           "thumbnail": ""
         },
         {
-          "title": "US Senate passes farm Bill, sends bipartisan legislation to Trump's desk",
-          "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNc0M2Q0FoWGE5UVNPdTBzTHl5UzR4aUdJMEotaU1DUWV0N1prbmRTMjhqdEpmeGRZVGJMQ29VMEw1VWRCOTdUUFJQRzNWOEdFOGZUaHEwSkh1ajQ3YURtNGdod0xIY0hHSDROSWVhZjVrQ1FsNWMySEVmNEg5YUlhTzFKRVFCTEY2RU5OMTZ5M1pLZjdzemNrblplaHEtVGJCd0xMWXZCN0p6TXozYnpEdEJzY0VhNFo0anl0TDR2a0tNTHZ1VTRIUmhJaDlkUXhfcnfSAdcBQVVfeXFMTmxpRTQ5Vmg1dXFMX2VMTG10SlhEX3VGbm5IYkdUZ1BCcjVUcW1xUTVsb0VfVHd3Z19KZFJia3dVSzlwN1g0Y21JTFQyX2VSeldqOTBqM3pjMjhuU3d3czI1SVdkUUlEWHF6YTRBRjVFdG5jLTJKMktYNlItb2xDZVBBMF9mNzlQSW5td2x6bEMya01vMG83YW9WUzVpeDN2aFlUWGVnTmx6Ri1rdHJJV1ZSUmI3Q3ZUZWJraEtOODRmUnR0M1JYMld4UG8xOVU1MnRJTmFjb2s?oc=5",
-          "pubDate": "Sun, 20 Dec 2026 04:19:41 GMT",
+          "title": "US stocks close higher for third day but Micron weighs on chip rally",
+          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPbW1DQlhUVjV0NXY0MFBUbzZTZGp4NElZck1FOHN6M1laVFV1SDVsdS1IUWhxTW9DMnQ2NnBjVnRuXzlNRjQzNExqN1k1bVRrbkoxei1hZHZzcTBPdFBsN1NEZmxyN21LT3NjSTB0TW1Lak5rNHVDNVJKcWRxSjQzVFBrTjNLbzl5NGNrckM0TkllMldMOTZ4QjVCMzY4TGd0QTJsbk5VTXZiV0JFNXJvVE1kTWY4VU9PbTc4R0QybDhHMHJsSVRhcVE5UVN4QdIB0wFBVV95cUxQbC00cHNhQTA4WmdveUdsX2FmSzFITkdsRzBnQXhpLXRkRGVzUzdrUVpNamhBYWg4VVQwdzRKRUZrWTY4SldVWHJvTmtWZWEwdUtMaTUyWEFmZ2dvalA4SWN5SjgtcERBWWxJZVV5cmo5REVWLXRkaUVVSFJxaE83VjlObTBsTmFvNUlmQUk0NVMtdk9oWTRoLVJBdHNmV1MyR0xVQm1odTI1Nkh0REpQZ0lMUEtGd0o3NW9aaHNoaEQ0dFhWbDZZaUJ4R2pjSWd5Y0t3?oc=5",
+          "pubDate": "Sun, 20 Dec 2026 03:58:13 GMT",
           "src": "Business Standard",
           "thumbnail": ""
         },
@@ -292,24 +313,10 @@
           "thumbnail": ""
         },
         {
-          "title": "Is the Stock Market Open on Christmas Eve 2026? NYSE and Nasdaq Holiday Hours",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQRVMzODVHcnVpTXpWemZUQ3R3RGFlSmU1LWYyZHc2WEdSNEo5ckMwdE1MdU9DdmpTclZRR2syWlZ5UnVSUFAyYmhFUlJQcjFsYlYyaW9melFhbUpnNFpJQlBpLUVXXzBjMzJ5N0I1eFgyN2dHNEF1amhfYm1ueU1qWWxnUEV6eXZjWHJUMEFIZW5welVhRU5wZm5yOVdYSWRUTWQyaGRjMA?oc=5",
-          "pubDate": "Sun, 20 Dec 2026 00:09:56 GMT",
-          "src": "Coinpaper",
-          "thumbnail": ""
-        },
-        {
           "title": "Korean stocks eye rebound as exports and US inflation data loom",
           "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPcjY5NnQ1VEpuMGJ3MVdqQ3hyaHV2TEQtQjdxaTN2cmhKMUxrd19jR19oOGtKemtNVzJpNV81QkI0QU5Cb3YwQ2QwZGhtVGd1S2k3anluUGZ2eVBMMFk2QWtiNXpyekRoQWtya2wyWUxZSlZLOW5VZ295blFCWUFSQ9IBlAFBVV95cUxQb0drRExFSkdEYW5FRFVqa1B1cDFMQ0wtWVZXRnZsY0YwTTFXcDJ2eUNGeWdYZlJWSEZ3X2xYb0MzczhQNk91S3p3TFNmUlVwMU03N3Zudzh3aGpnZzBMQVRFSmZIN0Zyd1hmLXZOZ1kzaWdRMnhWemRMOWp3cVpjenZucXZ1c0hIZ3hzVmtVbm1weHUy?oc=5",
           "pubDate": "Sat, 19 Dec 2026 21:00:00 GMT",
           "src": "Chosunbiz",
-          "thumbnail": ""
-        },
-        {
-          "title": "25 Years Before Nvidia, Enron Enthralled Us With Corporate Scandal",
-          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxORmd3ck55N2tzYXE5S3lpMmM4QjRKVWpFdUZraXNjX2w5bzB3MC1KbUZxV0hhYzFKZ3JISWpXUFN1Y1FlbjlZMEtVemg4eHgySHZnN0lSQVg0LUR6bF9IWGN2aWFjOWhJRTNDelVhYXFweXJGMjFmNzh0U3BDaERoZXJLeEY3VnBxbnhEd1l1RkZiYjZCQjB6YlRac2ozOFBO?oc=5",
-          "pubDate": "Sat, 19 Dec 2026 19:12:47 GMT",
-          "src": "The Hollywood Reporter",
           "thumbnail": ""
         },
         {
@@ -318,16 +325,30 @@
           "pubDate": "Sat, 19 Dec 2026 16:08:33 GMT",
           "src": "Yahoo Finance",
           "thumbnail": ""
-        },
-        {
-          "title": "Why does Nvidia matter? It’s a pillar of the AI industry, Wall Street and the US economy",
-          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQRmszR0FsT3J1VnU5cmtFcDFLa1M3ZUZiMTZWemxhTUQySnNndFJhdEg1M3Y3TU03bVRNaFk4S1ZOOS01eEh2MXJZVmlJeW1TRkhzSzV0a1o5dEpQZjRHWk01TWwxWUxiUzgydUh0M2Y5NXFHYVBXcER6NkYwSjBGNXEzUGpwOGZVdkg4Rnc3ZmkyUnZaR09CUGY3Yk9zanpyRVcwSkdERHpISVFSNkRCQ3NucUhyZ20xRVE?oc=5",
-          "pubDate": "Sat, 19 Dec 2026 13:56:26 GMT",
-          "src": "WBAP",
-          "thumbnail": ""
         }
       ],
       "КРИМИНАЛ": [
+        {
+          "title": "ICE prepares to arrest thousands of Somali refugees across US after Rubio determination - report",
+          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE0xN0R0NlNUa3l1LW41bTRabUdBT1dpX0V5WXo0RjhDLTJOcEozV3RIZzUzUzd4MU84X0dSUkJpczd6MFRWUWVJMjF0cjNtYkQ3bDVDVFpmSGI1WU1JUUdB?oc=5",
+          "pubDate": "Sun, 20 Dec 2026 07:09:40 GMT",
+          "src": "The Jerusalem Post",
+          "thumbnail": ""
+        },
+        {
+          "title": "Nigerian Man Charged With Three Counts of US Citizenship Fraud In Georgia",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPeXZsUHM3a3RFby1ScGt0VmhyRUZ4X2JZZFpRa0c3X0JnN3FwQ01KS3V0V3Q1UGxvb3Q4cVFIcVJieGxkc3g5TUoxYTF5eXZGS1UtYWh5T0F2eHdjS1JLN2VkQXE5NmFVb3U5MHU2YmpGZFVzZFhMQ2dSWThzVXhfbUxFeDR1N0ZQOGR0LVNJR0ZmTjNBQXk4Q3dIYldLdw?oc=5",
+          "pubDate": "Sun, 20 Dec 2026 06:59:00 GMT",
+          "src": "- TVC News",
+          "thumbnail": ""
+        },
+        {
+          "title": "U.S. Marine arrested in Hiroshima over alleged robbery resulting in injury",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQTFN6RjJoMkZpUkw2LUpiend4YnRwalpoeXc3SVNiNHo1aHBWQ1JNY0Fkc1NWNXZYOExRai0wbTNHdEh4S0lVMm8zWUdMQzF6dXFUTzRVQ1lBTXd3bTgzU3J0eDlLMXZMWFNjUk40NXFGTW9MQU13Yk93cTZWb0I5MWpvWDRVRTlzLXNXcmcyemhPQQ?oc=5",
+          "pubDate": "Sun, 20 Dec 2026 04:58:00 GMT",
+          "src": "The Japan Times",
+          "thumbnail": ""
+        },
         {
           "title": "Ex-captain charged with fraud over fake backpacks for school shootings",
           "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQcHZhUklMNXItYUxwZGU3dG9rVFc2eTBZMmtwRW40RVNsV3VCN0psZDl5VjhfRGhGdHNidmtzUTM0bzFVcFpjbFM5Sk9qTXNHSk43b1pEMmVKWXgwdmdCekN6Y09YTWlzTlp1Y3BCMlJhYk1sMVlHcFppaEZ3STg3TDNTWWVVcDJhZ005UU1neDBFN2VORUktV05HU1l4ZXRHS01fTkdzY2l5U21K0gGyAUFVX3lxTFA2TkZsakJNM2lvVUxacHBPaDJYQ0wxMVVrRnd5M0l6NFFua0pvVld2OVJZS0hfX0JTR1ZJMnJFLUludWJTTUR0TW5fZEtKWFVRMzJ6OEh6MXJvR080UXByYnh2V0xSSWVfWHdRTjdQdFpqZTVnVDR4eTRscFJkaGJJUGpubFo1a3REZjc4STQwYWhEZU5YM2hlMGxjeFJpSDJ2NC14TkxvRERSMnFrbElVbFE?oc=5",
@@ -406,31 +427,10 @@
           "thumbnail": ""
         },
         {
-          "title": "FBI warns Iran aspired to attack California with drones in retaliation for war: Alert - ABC News",
-          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOQ2hlRlY5RFh4YWgtOFBHaFNnc1dKRXh6Q243VXU0bUFUWk5TeThyVFM2Yk1jWUpnYWRUQkV6eGhZM3YzNzBzY296NXNwRlRXbWl1eFFVb0dvckZ4aUhsVHctOERRMkJJRTNZbVo1ZjVqejViYWxuaDRIY2Q0STZ2al9EVHlXVlgtbE9lSVhQbjZCSzZwTmtpM01uUWdxS2tPLWRj0gGoAUFVX3lxTE1wUUM0QkFNelExVzUzcVBxdnM2c1l4bklTdndFT3pzcEZVQXZkOVA0VHFRYXREZjAtcVhXcktBVi12VEZ6dVFRcEpVSEJZb0thLUs3NGY1d2pBV3BJOXdBS2NkWnJ1T0RrTWpzNm8yS2R5Q3ZnaDYyYmRMejdKYm5kd2RNZmhZOE9BdHRrU1NfdmlicXJUR3hZMDVTQldmN3lCWUFFYWIxdw?oc=5",
-          "pubDate": "Sat, 19 Dec 2026 02:39:23 GMT",
-          "src": "Breaking News, Latest News and Videos",
-          "thumbnail": ""
-        },
-        {
           "title": "Shin Bet vets 500 Palestinian police as US presses Gadi Eisenkot on Gaza",
           "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE55OXdTYmladWszMnBDRThVRW5yR2FmWWstRm9tbFlYYzNubThab2pjTG0tY1lXQzhfSXkwVkRYa2JSeDFLRWQxSXF3Q0xQMHdXcXhJaFBmMmNhLVA1?oc=5",
-          "pubDate": "Sat, 19 Dec 2026 02:12:50 GMT",
+          "pubDate": "Sat, 19 Dec 2026 03:22:39 GMT",
           "src": "The Jerusalem Post",
-          "thumbnail": ""
-        },
-        {
-          "title": "Ohio mom charged with killing 2 girls in fight with daughter is accused of firing at one who was running away",
-          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPNEFma1BIamlpSkNlNDh2SkJKM0NLVENyS3ZTdzMzaHJKWE9BdmJFZEMyRHR2b2ZjcnZZbWhzeUNYeEUtc0VqenRCV0pPclZNOFN3a3VCWUY1LW5sT19EZjdFbV9CdE1UNThnTlR0bTBOVTJLeTFOVXhxZVQzR2gtek5RQ0lvd1Z1V3lxc20wMktRbWR4LUx0QlB2NzRvRlhKX2JodW9RSnVsVGVQamwtY1M5d1N5ZE9UWUE?oc=5",
-          "pubDate": "Fri, 18 Dec 2026 23:02:40 GMT",
-          "src": "NBC News",
-          "thumbnail": ""
-        },
-        {
-          "title": "US Marshals: 2 brothers charged in fatal Short North shooting arrested in Kentucky and Puerto Rico",
-          "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQY0ZDRmJZQTFZcWpiZGxQYVhCSlBZUDVOSkJMQ1ZrUmRMczc4am8xQjVCMDZZWFFqenZIOEFiSGxxSTZLd1VVd2dLenQwbUNCUmNseE44eERvRnRrM0VRcW1wUEM4VUhsSlhBcVh5dTVvOC1rYkhpWjNCSkY3Yk5wUXZPTFRNd0I1RHoyeDZCclVNQjZnNnMwdDN1cXY5UXlmbDJEdHVENU81SkFrSF9aTEdFSHdyNEppVjdVNVg5V2VlMV90SzRsZG5lcUdPMUs3QlpQVXNSV1dfWUVsbU9lV1BvVWhMNkJXcjNqU25QOWpZQ0k?oc=5",
-          "pubDate": "Fri, 18 Dec 2026 22:39:00 GMT",
-          "src": "10TV",
           "thumbnail": ""
         }
       ]
@@ -438,9 +438,51 @@
     "europe": {
       "ОБЩИЕ": [
         {
+          "title": "Why Real Madrid are thriving in Europe but stumbling in La Liga",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5ublI4M3I3MXZjYzdVNDY3VnBncXRXc0R3Um1RSmNNTHRoX1hCM0o5dlJycmczdGVZQzlvWEFaUlBjLV9zc09iZU1wZmVEQ3k0MUwwOVhHb2NsV1A5dlhySXVxeFNEVDJF?oc=5",
+          "pubDate": "Sun, 20 Dec 2026 07:45:20 GMT",
+          "src": "BBC",
+          "thumbnail": ""
+        },
+        {
+          "title": "A blockbuster Sunday in Oeiras as Europe’s NextGen go for the European titles",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNWFgwVjYzZkE5aGVYZHB3Q1Jsd3lCVHVXYXV3MnAzVEZBZGhsNTV1TUdNWlRyZ1Rva1BNYTUwSi1FeEFBRVREaE1Qc09iWXllSjFFX1E3SXBTQnBaeDlTVjdqRV91aFRyczhqdElMenR5cjFLS2VVQWYwMjByR0dMYU9iOG44RHp2U0IzMjZBamFhNUd0U3A4blVkaUljTTYtZUNudzJ5RmMxQ3VzLWg4?oc=5",
+          "pubDate": "Sun, 20 Dec 2026 07:36:24 GMT",
+          "src": "International Padel Federation",
+          "thumbnail": ""
+        },
+        {
+          "title": "EU VAT and the circular economy: 2027 reforms",
+          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5oQ19DRVJJZnlTSG9SWlhyNHh3UEdFOUZBSFMtczA1MC1tS3ZnRVhvZFRNWV9NUTdiVHZETjY2VUN2YVNQS2Nrb1RFMmRUNV90MlV5MVhOUWVBVVZRc1VUQkxua0VHM2YxdnBuWXpqdnBiLXFxVGRWVmtUd1o?oc=5",
+          "pubDate": "Sun, 20 Dec 2026 07:05:13 GMT",
+          "src": "vatcalc.com",
+          "thumbnail": ""
+        },
+        {
+          "title": "Counter-terror arrests in UK six times higher than all EU states combined last year",
+          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNaW82WEVYWFptM1NQejE1WV8td0xSU2NrWXFWTFBIdG1xeTN3WFBFSTVBUEhsb0YySWFlemZudklvTTBPdWF0aUVvS040R29XWENURkh5R2FaQzY3WUROekp4REluZWs1TFJqMjMyUVZaUXRveDFfRHNtN19zTkttNG84LWRvUkR4MHFUaExXT3RKODh1Tm94WXVPNDBFVXhFZDhKSmt0d1dDWXA1WUxrSnlVa19SWVIxRzZPTDNDRG1GVnZMcnVBVlJOdmdMSnlmaUVIaVFEUQ?oc=5",
+          "pubDate": "Sun, 20 Dec 2026 07:03:00 GMT",
+          "src": "The Guardian",
+          "thumbnail": ""
+        },
+        {
+          "title": "Burnham’s big vision for Britain is increasingly blurred",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNSFFGdWlwRVpYWDhBNGYtY3lzLVhXLVpNTEFkX2wyVGpTVTV0Q0stdldJTjVOUlhpSzh6TzhETTJiSGdwQ0ZLRl9WemRTbXhoazJxdjgtbGNRazA4bGFyQWpVMW0zS21NV1RWdHV5MkVoWVJLRjNvZk5kdndNZzdPOFZweDh0SEw5NkN2eXNYdnNzRDlndS1Cd3lmdnVGQi1YaXFkbEFGVzlnTDdxSXc?oc=5",
+          "pubDate": "Sun, 20 Dec 2026 07:00:09 GMT",
+          "src": "The Observer",
+          "thumbnail": ""
+        },
+        {
           "title": "Microsoft and National Grid at odds over UK data centre rules",
           "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPM0g4UlpiLXJpWVJqOUMwNXdrSnVNSHBRZ1lrTXB6d2JFMmd3WWtBR2tvUFZJVkJjMExhZFhSTVI1dHVhdERLc01vZzBobjczMnBXUEZobXVaRTJiOS10cjQxeHY1THBsclhmSlhjT3ZnNHQ5SVhQb0Z2Rzl3cHBGLVBvMzEtLWVmTkxDLVhPSnl1ZjY1S3hvMGc4Tlc1cFBWb1RRTGx6cENEQQ?oc=5",
           "pubDate": "Sun, 20 Dec 2026 06:30:00 GMT",
+          "src": "The Telegraph",
+          "thumbnail": ""
+        },
+        {
+          "title": "Europe’s super-rich are flocking to Greece",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxON1lDeDJQQ3FMMWNRM3laa3FDZVI5QUtoM3F6TlNWUW5VWVVlMDd3bk9iUGRJZkJGMXRXREt0ZmVIZG54UHFXVmFRLWhXdURxUzBDbU5Ub1ZzbV9SbG0yM3R2eFJWVzhPMkU1SFlHRVRaaDgtM05uTFMxbGh6SG9Wc1pHeVFIVkNxUXRPajktdThvUmFwaFZRSXhR?oc=5",
+          "pubDate": "Sun, 20 Dec 2026 06:00:00 GMT",
           "src": "The Telegraph",
           "thumbnail": ""
         },
@@ -452,10 +494,10 @@
           "thumbnail": ""
         },
         {
-          "title": "Europe’s super-rich are flocking to Greece",
-          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxON1lDeDJQQ3FMMWNRM3laa3FDZVI5QUtoM3F6TlNWUW5VWVVlMDd3bk9iUGRJZkJGMXRXREt0ZmVIZG54UHFXVmFRLWhXdURxUzBDbU5Ub1ZzbV9SbG0yM3R2eFJWVzhPMkU1SFlHRVRaaDgtM05uTFMxbGh6SG9Wc1pHeVFIVkNxUXRPajktdThvUmFwaFZRSXhR?oc=5",
+          "title": "Where to celebrate New Year’s Eve in Europe",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNb2cyc0ZQRS1ZcXFVZUdQTUtkQlVtYkNrTXk2cHZueW9DQnVQeW1kbzR1bVhYUmJuMWxsX2pCT0I5ajdLZGptYTI1azFZeXgxT0s2Wmg5dzVmdFloQWdQZDNUREdiRngzNkhsUFBidU0wS3FNVkFfU0xUWTFSdEtGMXdWblJELVBxekcxLWFSV3NRYXY4bTdpeTI0aVBRN0c5?oc=5",
           "pubDate": "Sun, 20 Dec 2026 06:00:00 GMT",
-          "src": "The Telegraph",
+          "src": "Euronews.com",
           "thumbnail": ""
         },
         {
@@ -473,6 +515,27 @@
           "thumbnail": ""
         },
         {
+          "title": "Neither at war nor at peace, NATO weighs security needs on its eastern flank as new challenges loom",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOalZLVmQ3RjdLZWFoam90Q09iNG1XZ2JwNlQxVDVIZDdVRFNhMTQzb256Szk2VzYwck5RWkFRbVh5M1JnSWR0d1VaZUJVZEN6YTdlTFdKZ3dKS3ZLOXZiQll6R3BvWXlub3hCU1ZSdmVGLVctWURuM203LVVtZVd6cWtmbHcxZVRsR29CVTlRLXQxSk1uSVRUYTV1czg5Y3RubGtwVF81MGh2V0E2cmRlSg?oc=5",
+          "pubDate": "Sun, 20 Dec 2026 06:00:00 GMT",
+          "src": "The Independent",
+          "thumbnail": ""
+        },
+        {
+          "title": "In Kharkiv, Some People collective keeps culture alive despite war",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQeDZaVDBaTmFsdWJISEloM3BiSmp0SlUwSUF6NDgxTE5sYldXT0p6b2Q0cmwyZDlpOFJrOXNvSGEtR2RiSC1OUWRVYmN6NHFhLUxWcmt1cFFCYXdHNjh4Mk9WUEQ0ZnJyR01kb0dBcEpZenV0WFp2eFkwVkVDMEhDOU51Ny1GaFRrNThDTUwxUnVtb2VORUdBVmVWdWRiTklNRG9R?oc=5",
+          "pubDate": "Sun, 20 Dec 2026 05:43:51 GMT",
+          "src": "France 24",
+          "thumbnail": ""
+        },
+        {
+          "title": "Made in China: homegrown luxury brands challenge Europe’s old guard",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOdnhGNTFNTHlCT3lLaHBNRURPRDRuX0QtX0lFODlyVzBuZy02SS1XeDNNSHNNcVJqX01FUTlkNFBuWkh5TUotcmFNRVJ5TmtWa1RKZTNDYmJDUGZRQ2FVYlFhWHFiZnN6aGVDcUJhaEcybGszTXpXZWpOajJnR3JOQ3lfeTA?oc=5",
+          "pubDate": "Sun, 20 Dec 2026 05:00:30 GMT",
+          "src": "Financial Times",
+          "thumbnail": ""
+        },
+        {
           "title": "Foie gras, turkey and politics: France gears up for divisive Christmas",
           "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNRWc2VDBqWlB2RllQQzRKaF96dlR6a3RQMGpaRGlmbVZPSEx6SEU4UHVoVWVvVV9GUU84WDBuUGl0aHdBam9nU0dWUHdLWnJNdERoVkNmdkR6bE5ReTVKdWxmNGQtM1c0YVN0YmxfQklTbkI4UVc1c0Y2LTdmcUdTOTlZZkg?oc=5",
           "pubDate": "Sun, 20 Dec 2026 05:00:11 GMT",
@@ -482,13 +545,6 @@
         {
           "title": "Europe warned of threat to tax revenues from AI revolution",
           "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOdkpTREN1ZFlJSjhjS0sxT0U0UHBtSEo0ZmdVMl9pb2liTWJYV1haMFBOVTQwbUVqd2pwcjFvRVY2Z2l0bkJyV3ZPVU5kUXNad2RpcWwyNXV2QlVkck1WTUtHS1BtQmlQWmVkaTNFNEZtVXg4VmstYldSS0hmcjR6aVpYTXQ?oc=5",
-          "pubDate": "Sun, 20 Dec 2026 05:00:02 GMT",
-          "src": "Financial Times",
-          "thumbnail": ""
-        },
-        {
-          "title": "Made in China: homegrown luxury brands challenge Europe’s old guard",
-          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOdnhGNTFNTHlCT3lLaHBNRURPRDRuX0QtX0lFODlyVzBuZy02SS1XeDNNSHNNcVJqX01FUTlkNFBuWkh5TUotcmFNRVJ5TmtWa1RKZTNDYmJDUGZRQ2FVYlFhWHFiZnN6aGVDcUJhaEcybGszTXpXZWpOajJnR3JOQ3lfeTA?oc=5",
           "pubDate": "Sun, 20 Dec 2026 05:00:02 GMT",
           "src": "Financial Times",
           "thumbnail": ""
@@ -508,20 +564,6 @@
           "thumbnail": ""
         },
         {
-          "title": "Exhibition shows long history of Iranian student activism",
-          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPZk5wcGFycjVOeENmaEd4ZkRDZUZzMlZzRDIyMGxiX3V0ZWRkdnlpMXg1bm1DS3ZFUmlGSHgxZFlNY1g2X3J6aFgwcGdJbzg5Qjg3bXVxdUlDUFlfOEM1Rk1mMXBzYnpQcmY0Tmw4UDh3cGppVE41LXBZa04wdEFTOUZzaVcySjNQLVFGblF5SmdGNXB6VVFwdjBJUkVIVzl6TWVLOUJjUEdnZ0N3NmVYaDhMVndqRGZ4VWdnQW9UTHdTSmIyWUx5LU9iUQ?oc=5",
-          "pubDate": "Sun, 20 Dec 2026 04:24:16 GMT",
-          "src": "University of Exeter News",
-          "thumbnail": ""
-        },
-        {
-          "title": "Japan’s tariff-free steel quota for EU to rise 10%",
-          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPbUlwYTdLOEEyTXkzbkFrWVQ3LXlIUmZzeHB2UUdRR3lwYWlGcm5oWkJfbmtBOHhzeV9MclVSWVVETGNyT2ZTY3pZVGNlS0tTRmt1bDRFRDE1c2Y2MWtzNnhoZjBYVGczdHpqc3FZX285Y3dEQWNYZzZFRHBDSVpnczRVcEVyVzBhbF9mMlQzYw?oc=5",
-          "pubDate": "Sun, 20 Dec 2026 03:41:00 GMT",
-          "src": "The Japan Times",
-          "thumbnail": ""
-        },
-        {
           "title": "Burnham reopens speculation about early general election as Labour MPs ‘circle date’",
           "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNSFprZU8ySm5fcHJ3ekhJY25GbTRsRTZpbmRHaWdSQVMyeDRIYnJqa3czV1lXdUllOGFnSmlQanNJUjY1SGRCdjZ2ajRHTkFQenRfZFNGQkxuWG5feFZvREVHc3dXSm43a2wyRl9lbGVQVjZCMzU1bUxwOUVqVFNZNWlMSzRXeW5zdG1qM1NCdGFWYkE2cTZnRno5b1ZsYVk1X0U2NA?oc=5",
           "pubDate": "Sun, 20 Dec 2026 01:41:00 GMT",
@@ -529,63 +571,14 @@
           "thumbnail": ""
         },
         {
-          "title": "Joe and Lauren have jobs waiting in Australia. But thanks to visa go-slow, they’re stuck in immigration limbo",
-          "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOR2xvSHpKby1nNGtZclRaenN0bGlmUW5VTjdQS0FjbmVObE5TRDRycGJRQjlfQTlQa3NJaVdST2R3SXNCVXl1TGZSb3hjRktCVmV0Tk53ajRSS19Oc2pKa2d6anJoamJBZjltWmlwdk81SmRnczhwdXBFWm1Senlrd25PbTJzN3ZEVTRKZXdKUVYwUU5CMFVSUnF0MW9ZWktMejRVZnJpdDJJTnpYQUJoeVBfTWxsQlNIM2xUT3Fud2paWmtQSlJ6SVZ6dkZYcUxBalI3UElMZHd5TWxIRHhac3NGTk41Q1h1Z1FMaQ?oc=5",
-          "pubDate": "Sun, 20 Dec 2026 00:52:00 GMT",
-          "src": "The Guardian",
-          "thumbnail": ""
-        },
-        {
-          "title": "KGM Motors UK names new managing director",
-          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOY1dwMDJ0STRvUTRpQVphczhiVjlWd3ZaQmkybjhieFgwU3dZZWN0ckExZVpSSUZVMDg2LUQzdWh3czZrMUpPbF9TaHN4Qk02ZlNRNVMwNmRCU2VacmhJMi1RQURFMFl2b3JWa2dGOW9SSzUyUHd1eEUyaHN6b3d4SWNfbWNTZUx0U1E?oc=5",
-          "pubDate": "Sun, 20 Dec 2026 00:11:05 GMT",
-          "src": "Bdaily",
-          "thumbnail": ""
-        },
-        {
-          "title": "Russia's 'everywhere war' includes over 400 incidents in Europe this year, think tank says",
-          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNTWVwVnZpR2N4NlJkOXpPTGdLcEp0TFZRNnE4NzE3VC1jZ1k0NGtsV1M1Tnc5QUIzeWVHcU4waEhGYXFRbWNOUnRtV242bHN6MnE0OVp0MW9uaE1yT0VHaFA4NE1LRVlMa3Y5a1hCY0NNYmdHWjJQTm4yVkt4MGpGakNoU0xSVVJzRlB6b1NkcXFjeU95eWtucmVRYy1iZy14NkNqT3pMSzN5bVg0Z0QySGRiZXB0SG9WMFpfOE5RSWVlX3VWQ1pqZGt4TQ?oc=5",
-          "pubDate": "Sat, 19 Dec 2026 23:55:00 GMT",
-          "src": "Fortune",
-          "thumbnail": ""
-        },
-        {
-          "title": "Creative UK appoints new policy and research director",
-          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNUC1EMTRtOFh2Rmdpa1lBZ3ZfajFYOWlLUzdGTFphU3gwSEZaUkRDdmtMU3Rmc0MxNDhNbkF4eDA3VHhOR3pISV82T2xCb0ZnWWdfT2ktU2dfU2VGZ25GVWxRRXlBMXlWZWw4T3lIT2pPYk5pejNxUGFOSy05Vk9ncnQ4TFh0Y3QybDFIZnhtbzZybTlUYklVQVln?oc=5",
-          "pubDate": "Sat, 19 Dec 2026 23:47:15 GMT",
-          "src": "Bdaily",
-          "thumbnail": ""
-        },
-        {
-          "title": "Briefings against King over Lords plan must stop, says No 10",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE55RkU5czc0TTB1ZGhtVmdWejRiTFNjbDY2LUJkVlNObHRuS1FxVzJjSUNWS0xYUlJPVElnTFdxMl9raldPSHM5R1ZLaWNpZ3JmNkF3QnRPMmpaTzQ?oc=5",
-          "pubDate": "Sat, 19 Dec 2026 23:21:26 GMT",
-          "src": "BBC",
-          "thumbnail": ""
-        },
-        {
-          "title": "French police arrest hundreds as cost-of-living protests sweep country",
-          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxONGg2YUF1YUhMLTZzWU1Zb05DdTdLZDU0NkJiYkl1NGxnbGVmcGxrb2R0V2FxaUpYelZMTG1jTTBtcFY2QmFoakFSbHpvNHRBcHZKckhxVlc4LUZtS29EYjNPMk1nRVZYQlhMNkpseVJjcVpkNkFMZnZYOF9iV1MyRWZ4RTZkeVRTMHd3REZTUzllY19sUzUyYTE1cVhVcUdhUVBFblh0WDAxNTTSAbABQVVfeXFMTWxsTndGU3o0enYwM0gyRGZyVmIwbURPR0FjMUktbXM1WTFrQzNRQk1LRzFTeDhnZTZKazhJOGl0TUlLdVNTUUxqMG15a2t2SkkxU251MGVUMmZ6RWJqa2wwZjhOVHBRYTBneFJRTVlhU2RESU9OTEMxTU02Vm9xNEVWaUlHV3NQakg0eHhrQUt6WFhjYTZnOXgwQ2lCaXRydGNTcHJ2N3I5eXZwT3BkaXk?oc=5",
-          "pubDate": "Sat, 19 Dec 2026 22:45:47 GMT",
-          "src": "Al Jazeera",
-          "thumbnail": ""
-        },
-        {
-          "title": "France: Hundreds arrested in fresh cost-of-living protests before Christmas",
-          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB6eU15aWN5VHI0MFFsWF9zN2JEV3R0cWRxRGt1MURhTGxGNkdOcDkzT20tX0J1TkJ0ME5GRzdlQThLb1ZEVUNGQl84bnNtUW11RlF4ZXoxb3lfT1Y2TG13bnRyM1NkeXlLUHNjNjZ30gFuQVVfeXFMTzVlcTNTRnVxQS1kRFpJQnBJMy0tZkJDa1N0LWFyUTEzQ0dYSGsxZmVtRXlmVzlYRFFBaHZsNFp2a2YyMmYyQi1nc0JjbTlITEhiTlA0WHlEeWJ4STlsZERhOXpGay1JZzdZYVE5UWc?oc=5",
-          "pubDate": "Sat, 19 Dec 2026 22:17:19 GMT",
-          "src": "DW.com",
+          "title": "Power struggle: Germany's ageing grid feels the strain",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQVnItTEwzam0wMWktdm1IUExUZGpvc21YVjViMzc1cHRqcklmSmFmRlo4NDcyeXBhVkZKR2JlczFkTHI3akZpeTJieXNmVnZVbjlxUUdGZVplRENUcHFTanllR0tZT0JKUjFjemRxN2gtSGREMS1JQXU3SDhJdlNyNHNNSEhnakc3bjAydmM3ZVhNNWZlY2J3ZGYzWWpORUstNUE?oc=5",
+          "pubDate": "Sun, 20 Dec 2026 01:29:35 GMT",
+          "src": "France 24",
           "thumbnail": ""
         }
       ],
       "ЭКОНОМИКА": [
-        {
-          "title": "Europe must unlock private capital to compete in advanced technology, ECB argues",
-          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOZlhWN3ZiZlotSTR5YW5UbUw0OHBNQ0s5S0ZEYWhfUzBHU0pscDJHcFVvME9DaFdjVWZkMWVwcG1rM0xXXzhjOHNRYmxxd1NEMmRoVXBXem1QcFNEakNFUUY1TW81eFd6T0JjYzFWeXNnLWd0cEhsWDRQbUVpMkhYb0Q4aHVUSndHb0tjNGM4SWdXdzZicGpyRWVuRTBDbEdGelRETGQzWHlsYTYxUlhqd3FhYzM?oc=5",
-          "pubDate": "Sun, 20 Dec 2026 06:30:00 GMT",
-          "src": "Cyprus Mail",
-          "thumbnail": ""
-        },
         {
           "title": "Siemens Energy Stock And Europe’s Grid Spending Surge",
           "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNTl9ESlI1cGpqa2IxNVgtaFQxWVh3TXpRNmllVjg0OVpDT3B3aEZQZTNRZjNCTFhZZk5UOE5EQlZTZXlKZUhFc1NpQ0U4MFVoejF1YlB2WksxNEMwdnlqYnBLQVFET3M1SlFTN3J6c2d0cVI3YUkzVUdjcDZLM2MtR3hzQmJRWm94eVJYOWFnY2ZjV216ZjVWX0I1QS1jS1ZqSXhzeWpwNlF0d1RPOVItcUxuUmZZYW1KdlRUNG5WTWw1U3FrUTRab29CeDJjQdIB0wFBVV95cUxPOEVIckJta1duejNiWjcxRE1hVEgwZ2JmUEZnVllMLWlFaHQ3aEtHM0RmOHdQMlRRb2N2VHZWeHFxdFFmQmZZdWoxTV9VVDhUanJjUVMtVGZvLTRadkFCMDE0S1lkNmx4OTNEYlJBRzd1R3dxc0lVaEQ0UFdpTkN3VjJUT0NuYTY3S1hxLTBMTUJqYTkxdXFCbVM3aFJoS3BWSXFZY0NqaHNSRnp4b0RscjNwMk5UOWZFelZfTXY2blNCMGFCeGZvRDY2dHN2dGNDOXBz?oc=5",
@@ -683,16 +676,16 @@
           "pubDate": "Fri, 18 Dec 2026 13:43:51 GMT",
           "src": "montelnews",
           "thumbnail": ""
+        },
+        {
+          "title": "Europe’s energy trilemma puts affordability first",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQWUEwV0E3dnd6SWJ1S0VRWFRBb3BiUmZQdmtLUzUtV1YyN29MVEtjN3hzZ1ZSbHVTbC1GeU0wRzNGcXVaam5FTXRiS1JPSGlWMVZPQ2tERmpGT080NlBUekg4SjBMVDJ2Rng4YVRPRDdDazgtYmpCRG95Q2k1LUhfVEJON0hCWGNUdDVpWjlIS1piaEVsWTViUFZWaW96RWZDWnhEbzJB?oc=5",
+          "pubDate": "Fri, 18 Dec 2026 13:42:00 GMT",
+          "src": "montelnews",
+          "thumbnail": ""
         }
       ],
       "КРИМИНАЛ": [
-        {
-          "title": "France: Police fire tear gas, arrest hundreds as over 70,000 protest; PM Lecornu says rioters “should bear the cost”",
-          "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPYlptbE1tTFRBa2t3cmtBSEI1Sy1Xbm9US1dSMFF6c2Rjb0JzTlY1RXBYZWw2WUhHY0VVelRvd2JpRTZRWU1wUHRJUC1fNkM4bTFZRUxqb3Bic1czcGl6d2RfckQ1M3NERm5fdVRrUzRFX0NJaFdVNW13LWRTc0trZV9hYkxZRnJReUZ4bUc3U051SnZyQjNVMmZyOENzVnRodXRVY2JWcmJvNV83SEdGWk5KRVpWNGc3Y1dBWHlCZkhDZTdWN09ieC1SZUdPZ21Rem9feGtkd0pnUFRuUXA1dER2d1haUXNvVmItblZ4NmhwYTdtWG5tb0dvT19FX0JPVkVZTg?oc=5",
-          "pubDate": "Sat, 19 Dec 2026 23:46:00 GMT",
-          "src": "ANI News",
-          "thumbnail": ""
-        },
         {
           "title": "Russian hacker sentenced to 100 months for attacks on US and European energy infrastructure",
           "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNWEZ0VW83ajJHdG5jSi16OVE5bklsUkZHaGN1eEtXd1JxdWEwNGZPQkhPQWhfc0F3ZVhWRVkyYV9VSWpLZ2Z2MkR3cExsTXNKTlctYzVGanloTFVadldwMEtvS3BxcS1RcEZUWjRWTGVNNEZONTdtcTFkTDVDWGx3eGI5dnpxb2pnazdrOC1Dei11emxrNlhRZkRrVVZKbThoOHJRdWFPSDBwV18zR3NCQy1PLUxyeVhNSU1EUVBaM3Z3ZUxxSkJWTWJFYzlFbzFKcjcxZGNvNTJfS2PSAeABQVVfeXFMUHY0SjI3cnN4ZWFfbk4zMFVqQzNvdEV2NmNVTW1obWhjNUtmcnAxLWtFbk9QU1VNNVpuSUp5Ym5kbnE3Rktodk5vV1FmbG8wMkZmZGdlNzZSUDFEdXV1NWdOWndsRW1qS1prYUtCQWNuYWVvTmE1NzVPd3ZFeGhGajdFWGFJX2NFczRGSTZGUmc2ZF9aeHFnRHF4azNtTHg5SnRaQV9rVTNickNfcFdyVGUwQkZMeTZKR1BCcUg3WXJUb2tjUFgyZkpUSlpFbmtiOXY5bWg5cENWRTQ2T0hfZ0U?oc=5",
@@ -701,10 +694,10 @@
           "thumbnail": ""
         },
         {
-          "title": "France deploys 70,000 police to prevent repeat of October riots",
-          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNNEMtOThmV0tzNGNCTTA5dE5DZzIzcllkM0VHYnU2OVY5VHgwajlLMURRbTVnQ3hKVFhQaWg0V0hTTm5yRFppNHFSemFFTTdlcGJYUzNNTDVNVS0wUWtFWGp5MWRDZktHWkNqbXZmRTdCZDJ1MVhYcWVKQU5NUG92VzNpVzRoVE5qVFdQTWt0V2RCQkN3NEJnd1VmeDhkNkl6QjJFOHM3UjVOX25nNnJlNNIBsAFBVV95cUxPTUxBUDlmNDFhZUdkNktrZDlQVE9PVjdHbTVxMEVWMDRqRl8yamY3eEN5NHRMNkZqazBpZFViTWxPbkMzdjUxUTIxTVhLYnpQWHNpcUVUY0tzSGZfcUhEQWFkZTN1QndFUzlfYUNEUnc4T1dhOHVyX3UyLVRwX1ZSSEQ0aXNuMm1WWUl0M2RSenNFaFgxUGFLbW1kTGdSWFc2c2szVWhYLWNFUmRmUklQMA?oc=5",
-          "pubDate": "Sat, 19 Dec 2026 01:47:26 GMT",
-          "src": "South China Morning Post",
+          "title": "U.K. Court Suspends Wife’s Power of Attorney Over British Explorer Ranulph Fiennes",
+          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9QRmhHd0JEbEZXUWdCcDV4cWFwT044dDBDSzV2anRmMldCLW00WDQybWhkZ2NRUzV2WEp4MXN0VkFLckNmb2Rtb2VEc0tOTF94MTZpc0didGZmUnBXdlRZT2lGX2RtX0JUcnBJaklPQ0dFRkVpN3FpREdEWQ?oc=5",
+          "pubDate": "Fri, 18 Dec 2026 23:02:44 GMT",
+          "src": "The New York Times",
           "thumbnail": ""
         },
         {
@@ -712,13 +705,6 @@
           "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOeHlyZ2hYR0VKV1BxcXp4Q1NlZ1dvZGR3eUJNNkZ3UEZuSUpKOGxsenM1b2p3dHNkX0hIelhWWENyX1ZFTE5KTDhQNlliLWcxZ2ZSZlVoN180SmhSRXVwSmY2TjJiZUFjWU02eFJYTEY0RnFSZkVqUU13bW1pdUl0bF8yUVVONGVfVDN3U2x4Q3VIMkt2NXNZLWRDdTZfUQ?oc=5",
           "pubDate": "Fri, 18 Dec 2026 22:21:54 GMT",
           "src": "Flicker Magazine",
-          "thumbnail": ""
-        },
-        {
-          "title": "European court rules against Czech Republic in gay adoption case",
-          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNc1g4bmVBYW5rVTE5aXQwTXBLN2Y4eHNLRGpocU5ELUhoZkExUlQyNWhzX0dud3dYSWlmdGVVOWw5alF2cGplcUZFX2R5VDZrR2VJbEVaR2tTbmFud2l2Z3MyQmhJVU94bDMyOGQ5RnM3anpPTjJjcjFVNHkwVTFvaGZyTS10MUxYRldlazhac1BVVjBWVnRkZF9nblVvSm1TdlE4dUdYS1U?oc=5",
-          "pubDate": "Fri, 18 Dec 2026 19:25:35 GMT",
-          "src": "Watermark Out News",
           "thumbnail": ""
         },
         {
@@ -771,13 +757,6 @@
           "thumbnail": ""
         },
         {
-          "title": "Court of Justice rules that Italian legislation allowing tax disputes to be settled on favourable terms breaches EU law",
-          "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNUGNGRWN2RVpVRlBlRVBJQ18zUFhXS2tpUnlOUWZRRFpDUXkwNTFDOWxCbTRUVEVtZVlaNDBDREZyakJzaW94SlhUZjVZUm10ZktFUFlmRGh3TWpFVjMxYzNNT29rb2ZuZ1lDSDhWSXhhNG9zSl9sUUtDU3FXOENxcE5lVHZxa0dzV2tZUE1USmxqVlJ1LVZPZHhYNmZMdjhkaXF6SGpZUUhBY1lCYWhKYXFRWG5hZ1lmU1h1VFYzWFZmUGdpdk9TUVQ1MFAyTldSTWFNTlBEVkR4Njd0NFcwZHpYTnlSb2c3aFR5TlB6ZFhNYlhMLVByZ2d5ZjZUS3Y0?oc=5",
-          "pubDate": "Thu, 17 Dec 2026 23:00:00 GMT",
-          "src": "Agence Europe",
-          "thumbnail": ""
-        },
-        {
           "title": "EU prosecutors raid Madrid HQ of far-right Vox party amid fraud inquiry",
           "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQUmVfbHpOeXJzcTRfSkx4c1F4T1lwRDZobV9GUVNSLXVNWGZKbFhyckJveEsyQkxHa04tTVZkR25DLV85dWRYeXBxOE9LM21EV3JPSlRvSF9sbG1pV2tpZkhkck5xZ2Q1STByT2RYNkVCTENFelljR09TRzBGUktYX0ZBNFR6aFhCbUVkOFNlWnpZNEZsUWpObUZweVl6TVMy?oc=5",
           "pubDate": "Thu, 17 Dec 2026 22:31:00 GMT",
@@ -789,6 +768,27 @@
           "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPM3doSVFGLURpemhXaE9GUHRYQnlBbklOV1JtekRCYkVVajJqREFrd2lFVm0xYzVDUG5uYnMzZDlFa2JhZXh2MXljYll3TTdNSUE5VnpMYzQ1U3VQSlRSLWd3SGNFaFdPZmhjRDF2VFNXekhmRTRoZ1k0R2xNQmY0ZFY1czM2dU9ycG9ZNXZodU0wRWxlcng5UHc3d2VZaEU5TGs1T1gxRkYxdw?oc=5",
           "pubDate": "Thu, 17 Dec 2026 22:24:15 GMT",
           "src": "France 24",
+          "thumbnail": ""
+        },
+        {
+          "title": "Police sent to HQ of Spain's far-right Vox party in EU fraud inquiry",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1SUzVyMjl3elpiOTFMRTUtRWRjeW9kUVJ3TklIQmR6ZmU0ZDJGQ3J3MFkwaW9vbFpCQ2NKNDNqS1BSb1lTdUhEbXExWU9VXzFicnR5eXlaSlptZHc?oc=5",
+          "pubDate": "Thu, 17 Dec 2026 22:13:02 GMT",
+          "src": "BBC",
+          "thumbnail": ""
+        },
+        {
+          "title": "European prosecutors searched Spain’s far-right Vox offices as part of a fraud investigation",
+          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPcUp1d1RSV004LXFoMnBSc0hpLWo2amhnTWpMYWhxLVcwaUg5aU9FRjNiUm9KOWJ1QUpfd1pCVGZUZDNjaTlBSHZXbklBTy1jdHhNOE91ZzJsTUNKQ1ZiTTRzR2Rld1M5bFEtNU1ISXkySkdiREJrdnNTbW5lTFdyS1A1STFmQ3BZQXNhMjg3dFkycTB6ZWxtOEZpUzBhYUV6N1dXQ0dvRmtXOEFELVBxTzBwYjROU21yVmpISE9oMW9nQQ?oc=5",
+          "pubDate": "Thu, 17 Dec 2026 21:17:31 GMT",
+          "src": "European Interest",
+          "thumbnail": ""
+        },
+        {
+          "title": "Czechia's stance on same-sex parenting challenged by European human rights court",
+          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxObkxWaU1yRkRBbXpHenZoUzNIcTN3Sl9lWjE1bjVIekhRZm0yZ0ZpSm1sYi1teExseTZsVVlpY2FUR1BhMXhveGNFWGUtaHh2Sl9Mc3dPZHdpVjV2WWVzcFlJVGJCZm5Gc2xmTFJEQTUxUzZMTXcxQzUtVFRoRkt3U2dJZ08wazFLOEZHbmoyTXZuQTYyLTMtQXFQZHhkanIxaHdLZUNZSEIzd3loZUQ5c0hrYVBJWlZLVjRFS0lB?oc=5",
+          "pubDate": "Thu, 17 Dec 2026 14:55:00 GMT",
+          "src": "Expats.cz",
           "thumbnail": ""
         }
       ]
@@ -802,6 +802,48 @@
       "ОБЩИЕ": [],
       "ЭКОНОМИКА": [
         {
+          "title": "Нефть по $54 и две разные реакции бюджета. Что меняет отсечка в $50",
+          "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1GR0Z1OGlycWVfY3dJRDc5dy1ZVVNPdFc3V2JubmpDTFJrQ0VxQkhIVW1sWXJLRk1DMU5BdUJad3Z1SlV0MklQbDh1YmJidw?oc=5",
+          "pubDate": "Sun, 20 Dec 2026 07:52:49 GMT",
+          "src": "Smart-Lab",
+          "thumbnail": ""
+        },
+        {
+          "title": "Курс доллара в Самаре сегодня: где выгодно купить и продать USD в банках города",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE15bnJVdllHRUpsMWRRUXVaV3M0QTZldkxhellRR1dCcTNBelVYZmF0QVJkX3gzczlBRjZwWHAxclJlakZjVkxjQUUxSXIxc18yOWdzWjdR?oc=5",
+          "pubDate": "Sun, 20 Dec 2026 07:32:00 GMT",
+          "src": "САМРУ",
+          "thumbnail": ""
+        },
+        {
+          "title": "Когда ЦБ снизит ключевую ставку: прогноз эксперта",
+          "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFAyVV9HYXNSWTFzcWFjOEJLUjBjZlcwM1FNbjFTYnZZU2NCZGQycHlMb0JvbVhkWWdyWGpMTG1KX2Q0ek04bHc?oc=5",
+          "pubDate": "Sun, 20 Dec 2026 07:26:46 GMT",
+          "src": "DEITA.RU",
+          "thumbnail": ""
+        },
+        {
+          "title": "Дождались кучи дивидендов, жесть от ЦБ обвалила рынки, ОФЗ дают супердоходность, рост инфляции и другие события рынков за неделю + инфографика",
+          "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBLV05LR09YYU9ta0R6QkhqY3VVM3Z3b2JfWkRONWZaV3h0UFpBUjFoWGNVWE0xSTlSUTMtUExWQ05JRnp6VzY4STloV1lUQQ?oc=5",
+          "pubDate": "Sun, 20 Dec 2026 06:57:27 GMT",
+          "src": "Smart-Lab",
+          "thumbnail": ""
+        },
+        {
+          "title": "ЦБ установил курс доллара с 19 декабря на уровне ₽83,4458",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNTjNqN3lnRmhodC1JUHNnYmF0X3YxaVdFSk5STzNzdGVnaUF0T3dRLTZFN09zVGFpeWZVMkFGZWdVdkNYVjRmVDJuQVBXejRuZ2hmakROLWIxNHBVS1VrZHlBb1p1Z3FrT3dpQkpFMGcyYWZaM00yaHY0M180eGhFRm9pVnEyU20waG4zX3R6SVpETy03VU9venpR?oc=5",
+          "pubDate": "Sun, 20 Dec 2026 06:42:37 GMT",
+          "src": "Marketpower.pro",
+          "thumbnail": ""
+        },
+        {
+          "title": "Уральское ГУ ЦБ : почему регулятор сохранил ставку",
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQTk5uQUlRa1pZelN4SUZDVnVUWDFVSmNjLWhQdkM0WldhVXpfNTZqNEs5WEF6X0RxYzJuVHdZMXlKU1J5NnA5MHdvRTNmbWNLc3NQdjNfRjRCS2xEMG9NMkhwSmN6anVUX3hXVjBVRmg1VVZwQmFNelM1Y3REdkZoR19EcmR6RmRGVXNwRg?oc=5",
+          "pubDate": "Sun, 20 Dec 2026 06:40:46 GMT",
+          "src": "Эксперт-Урал",
+          "thumbnail": ""
+        },
+        {
           "title": "Россиянам с наличными придется объяснить, откуда деньги: ЦБ кардинально меняет подход к проверке сбережений",
           "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBwTnlPZ2lmdENIdEVDc3NGdDRsRGxrWHRJUGUyc1BGdWxRUFdqN2pKOXVVZWlxUjd0QjVsZldKRk1zdjcyOGs2STY5TzHSAVJBVV95cUxNOHRLa0lZN1N2SV9yZkZ5dGp2cjZvbFlFRldjRUxOZGFWYldyZXRHVk13VWVhYW91WTJPMi0wLXVNVU9RWHlzMkdIS3ZkU2Y5WHdn?oc=5",
           "pubDate": "Sun, 20 Dec 2026 06:30:35 GMT",
@@ -809,21 +851,7 @@
           "thumbnail": ""
         },
         {
-          "title": "Когда ЦБ начнёт снижать ключевую ставку: прогноз экспертов",
-          "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBFSmVMalFCX2U4alRtT1ZFZ2htQUtOSDhHa0tmNGljMFotdll2QzIzNnVCNkJ2OUdmMm9wTnlRYTlQVUlGWEE?oc=5",
-          "pubDate": "Sun, 20 Dec 2026 06:30:00 GMT",
-          "src": "DEITA.RU",
-          "thumbnail": ""
-        },
-        {
-          "title": "Рубио назвал Россию в числе ведущих экономик мира",
-          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNZkF6TTFTUXkwSFJYU3B5OE1aQjUyYTkwVkZ2am9uNXgycjRDM0tGQ3RfNEJUeGdpRUdSLXF2UmtmMzdIbnY3enRHdEE5ZHVOXzB2eWlVY3ZRcHBpMXZMcVJLRVBHaUV2a1FmTkprVWo4RGZZWHAwSW1tQkVsTmZEZGh4WFQ?oc=5",
-          "pubDate": "Sun, 20 Dec 2026 06:23:16 GMT",
-          "src": "Ведомости",
-          "thumbnail": ""
-        },
-        {
-          "title": "Доллар по 48,5 грн и минус 1% ВВП. Какие прогнозы по курсу, ценам и бюджету дали аналитики на 2026−2027 годы",
+          "title": "Доллар по 48,5 грн и минус 1% ВВП. Какие прогнозы ��о курсу, ценам и бюджету дали аналитики на 2026−2027 годы",
           "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNSlZHUk40T0NBZEdEY3BUaTIzTUVNTGZmbUZuVFZqZFNvVWRGUHBjX1k1Qk9XMG5zOXlsT2t1M2ZJTVZhY3A5d1hHREg2bDdQRmxqM05YSk9LWFAyQm56WmVyN1ozYi1KeklQc2tJcHc0dEFyY2ppTk9LcXFxYWhtRy1zVWdPTmw5dkU3Yy1LVkxvOEctY2JkMXNGS0RfQW9NNDU1dVd2MmNkUWE4YUFNM2FkTDJEOG1wNTdsUk55SDg0NTktQTVkaVVn0gHCAUFVX3lxTE1pMXoycEliOFJ4Y1o5YXdPQ1JIdk5JMEJQS09hXzNfUGFEN0F4VlNZODhvdjhhU19SeFNpZlNEQUp2NlV0Y3hHYVBycE5xVjdCZjQtTkplRDk1aGJ4aDRmVDdHR0dHczhMZDhiNFEwRFFVdUdVLXN2QmtuaDZyVHVBUXp4dEpoVGdHZExuUzA3dU81SmJjeHJiWnRVYkU5cG1tWnlsbXdJTzJOUy1jNUxzckNEdVZTWkRGZ29vcTBqTVV3?oc=5",
           "pubDate": "Sun, 20 Dec 2026 06:15:00 GMT",
           "src": "NV Бизнес",
@@ -833,11 +861,11 @@
           "title": "Рамазанов призвал органы власти и муниципалитеты эффективно использовать бюджет до конца года",
           "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxORmVJaUJITXctcHdjajZ0X3RaRXR0OXpuQjUxandjY0pKblViMmxaMzdqVTlxSGsybG5aazhpTUZoYVpKQ0ZrWHFUUlY0am4tZzVWNW9QRXA4Vnc4elB3YnhPdTBHVkZyR0lVTlc4ZmNCN1hqRUF6b3o2QnJ1c2J3MHM1akkyN3ZWT3N3UjhUeGlxVTRhLU9IU2pXMWVZMTA4d3l1d25uWHFOQmFOQTl2TDZGcw?oc=5",
           "pubDate": "Sun, 20 Dec 2026 06:00:24 GMT",
-          "src": "Махачкалинские известия",
+          "src": "��ахачкалинские известия",
           "thumbnail": ""
         },
         {
-          "title": "FT: Конгресс США впервые за 65 лет может не принять оборонный бюджет",
+          "title": "FT: Конгресс США впервые за 65 лет может не принять обор��нный бюджет",
           "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9vRlpuZkxHYW95VXU0OHFBNk8tbXp2NkZMZVFCekh4R2dGeENGV3dQa09SLV9xRXA2cFVJTDdwcHozeFhwXzB6RTNkbTdXbzdGNl8yWtIBU0FVX3lxTE83OUk1Z215ODhON0xqTmFCTDZvX0ZNRjZYVlFEX0JNd3lwWHNoSVY1c3A5R1BMQThpNlkyV25QY1FUUk4wcXVpWEdZeDI5M0tIQzJn?oc=5",
           "pubDate": "Sun, 20 Dec 2026 05:57:00 GMT",
           "src": "БИЗНЕС Online — Новости Казани",
@@ -872,151 +900,179 @@
           "thumbnail": ""
         },
         {
-          "title": "Когда ЦБ снизит ключевую ставк��: прогноз эксперта",
-          "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFAyVV9HYXNSWTFzcWFjOEJLUjBjZlcwM1FNbjFTYnZZU2NCZGQycHlMb0JvbVhkWWdyWGpMTG1KX2Q0ek04bHc?oc=5",
-          "pubDate": "Sun, 20 Dec 2026 01:30:00 GMT",
-          "src": "DEITA.RU",
-          "thumbnail": ""
-        },
-        {
-          "title": "События недели: ЦБ сохранил ставку 14%, Путин выступил на саммите G20",
-          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNeHNlQ1djR1pvcVQzM3AwMDZzV0xzbURmdkFtWXJET0lRdFNsSFdZZi1DSkJCVVYtcmxoeUdLcHRRdVZxWHM3UndPT2tOOGlVUHlqR0JUcDZrVjhaNVZ5Y1o2cFljbnVQR0dqZHVGU2RibWV3UEhDaHZRSnA0ajRGVVRZdXJiRkJIajRQOE1OT0NwR1c2RlB0NEhxVVZPQlVBdHMxVXM1eFdPZVVoWmRwUF8tNWs?oc=5",
-          "pubDate": "Sat, 19 Dec 2026 21:00:00 GMT",
-          "src": "Реальное время",
-          "thumbnail": ""
-        },
-        {
-          "title": "Более 50 старшеклассников школы №1 г. Серноводское прошли курс цифровой грамотности",
-          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPbFhMY0ZWS0ZGcmJxMlE4NGRQeUhrZkdGT1Z3a1FKU2R0ek03VVQzVGVzUmY2dl9FQVNySEJYWlMwRVFydS1YSW1LbWlsTEJiZi1LUlpOWVJiWlN2a0pHc1YtN0c3aFlsQjdBRzRTZ2c2Q1BVM2kwRThkTDcwczM2VTFseERZem13LXM0akx6LWxsQXBWeUJEeUVsOHY1eXdBOHphVHpYTlBEVGdqZVlxN3dnY2diLUJT?oc=5",
-          "pubDate": "Sat, 19 Dec 2026 19:34:28 GMT",
-          "src": "ГТРК \"Вайнах\"",
-          "thumbnail": ""
-        },
-        {
-          "title": "Спрогнозирован средний курс на 2027 год, когда проиндексируют пенсию работающим пенсионерам. Главное за день",
-          "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBvOWRLeTZhdDgxSFp5aGIwQ2RKem50dExlaUotRnRYXzdWSWxoQ05lenpyc2NQbUFhSjNOcTZ3Qm9US25ROTBTeVE3aW1UbGg1cUdoRU5Hcw?oc=5",
-          "pubDate": "Sat, 19 Dec 2026 18:00:00 GMT",
+          "title": "Курсы доллара, евро и юаня на 20 декабря",
+          "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9rRnRUbjlTZnFrSkVSV2trbUk4dHhqajdEa01DbVltal82eDBubHdTTy1QMm1VbWwwaHpYdU5OR0lhZ0wzdENDOHpjNG5sQUpucktNVW9FYw?oc=5",
+          "pubDate": "Sun, 20 Dec 2026 02:00:33 GMT",
           "src": "Банки.ру",
-          "thumbnail": ""
-        },
-        {
-          "title": "Набиуллина заявила, что политика ЦБ не избыточно жесткая",
-          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxON1p5TV9IdFJIOEJTblowZGd3XzcxMHJCT1l2Q2xiNm56Y2s2X0U4X2N1ampEdjlFMXFrR29LNER0NVpUaTdMTFI2MXhYejFDeU5seUNYYTRPbWw3SWxyU0oyeE1DVWFDWUZ5eFVJOVJGLUlyV3daaVFXYUtSZ21uRWJGZWV5TjlwSkZqbTFDbG9ncDQ2b0dlOFgwdTNXaHdKTW90MmFBTjhIZkMyWlFv?oc=5",
-          "pubDate": "Sat, 19 Dec 2026 17:23:16 GMT",
-          "src": "InvestFuture",
           "thumbnail": ""
         }
       ],
       "КРИМИНАЛ": [
         {
-          "title": "Глава Ставрополья поздравил сотрудников ФСБ с профессиональным праздником",
-          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOR2t6N2NRV21Cb1R0VWxhWUMyZnNEQlR6LUxOWDhQMUEwNl9yX0l3ZFR6QmFsSm0yZzgxRUhQYnB5Mkc2UExLa2J5NG5DT0xzamdIVm9MZnZGWWVBVUFFSEZ3ZWhia1F1Y1lBcmZHckZxVl9hUXZHczVxQUk3R2hlR3BVU29FaHV0U2tmV0dhR19aclc2Nm1QOE5jOUx4S0FYRENiNg?oc=5",
-          "pubDate": "Sun, 20 Dec 2026 06:30:20 GMT",
-          "src": "Портал Северного Кавказа",
+          "title": "Павел Малков поздравил сотрудников и ветеранов ФСБ с Днем работника органов безопасности",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQaDJEcUxwOVNodjlURVV3dUxlQWUtX1Itekp0U3p2NnJDbnYyaFhWTlBZbkttaFplSWcwZVE5YkR1MXM5dDg5Sk1TOUlnUURyNHdzTl90NDZRMW5vWkYxeXlEdTFXeWhIazVDT0U0MEh4MEVZWEZXLTY1a052U3dUdEpYMUYxSThwV0ZYX3o5TTlpWG01S2R1U1gtdWpWUnBCMFRKMkxibmF5bjBaVG81MA?oc=5",
+          "pubDate": "Sun, 20 Dec 2026 08:17:40 GMT",
+          "src": "ИЗДАТЕЛЬСТВО «ПРЕССА»",
           "thumbnail": ""
         },
         {
-          "title": "Уголовное дело возбудили после аварии на теплосетях в Благовещенске",
-          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNbWYzd1RXYVpLd1Nma0hlRkZJaG0xbEg1RTF4LWZSRWxfNjQ4SFgzbDhxZ3BVNnlLWGVMNExGVXE4Zk9GT3dBdnJBWGlTUF9OM0F5LU9yX2lNZ2gzQVgwSm9UZ19HNUpmVmh4QjVPYjNTSU9wUmtVS2pDaERGVVRCSGV2Ykk3Tlp2WEJmMXRYUUE5bXVYcjVwa0xiS3dtOWVoZUUtMkNGOTFWNFpyMVA4NzF0bnpqUmw2eG1nUjVYb1ZHRWlwaWlj?oc=5",
-          "pubDate": "Sun, 20 Dec 2026 06:21:40 GMT",
-          "src": "телепорт.рф",
+          "title": "Агенты СБУ с тайником и 1,1 кг взрывчатки пойманы ФСБ в Крыму",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPakNFUVJEa0xTX01HUUlVeDc4WVRmWktsTjRzcEExNXJTZjdVQW1lT1Zmc19Za0l6cHJhd1gwbTBxaG5GLUlIaHdra0ZoUXZ1TzF3cTdOY3lUUWFGajFEbDIzZHF0UzZ3MFhmM3N2ajNUZkpMVnpWdlAzLWRaaERfNEZkcWxDU2U3NEoxWENMUUhZU3FMSHlieWFiV1FGNHRfVHBGblJR?oc=5",
+          "pubDate": "Sun, 20 Dec 2026 08:09:44 GMT",
+          "src": "newizv.ru",
           "thumbnail": ""
         },
         {
-          "title": "В ФСБ раскрыли простые способы защитить телефон от мошенников",
-          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNVmo1djNJdVRQX0RnNVVhdGRCTUZLTWJuVm16NklQdjcwUERTUm4ySy1yTWZHTTNFNllPRnZiSjlHcHhMZ2JDdHM1blNiOEQyUTU2LTlOcUNvS056Wmg5cS1fdXRBbUs5RUkydEFBNV9wajRlZFZkZU81QmprTk0wRFRORld5R0c3LThMcnU5TnJiOHV1bUNOY01TZTBFbzFXUEE?oc=5",
-          "pubDate": "Sun, 20 Dec 2026 06:14:33 GMT",
-          "src": "spbdnevnik.ru",
+          "title": "В Крыму задержали двоих злоумышленников, причастных к подготовке диверсий",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNTnA2VEdJOC03bFNUZVRkaUE5ZkFMNUxLdW43WjQ4eENiWUVvcGxaQzIyN2FFcWZ6TURyZWRRaTgxZWlkRG5rb3VlaHZRY0huQ3NWZnBuTWRVcHFvZWdPclRxU0cycV94ODVYcndFRzZTWTQxTjZyQmhKWndoSnVTb2VfN0pSNzNTYzF6ZUU5QjlXd3pTQnk0czVsLUtIaU9RTzFxT3FETQ?oc=5",
+          "pubDate": "Sun, 20 Dec 2026 08:06:46 GMT",
+          "src": "Новости Крыма | КИА",
           "thumbnail": ""
         },
         {
-          "title": "Происшествия. Дайджест 16+. Выпуск от 19 дек., 22:45",
-          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOZVdJbDd3SlJDa3NVTXpFa3dCd2VRZXp2SWZla1FuMk9UaWJvQ2lWWGNNeFQ1cVllV2xxcmd4dkFNUmJmTlpXOHB2a3dpT0M2aVdlRDJqeENGWUNDSFJXTWdJT01PY2wtNE93ZWNqbjNCSnNaVmY1ZktDRUFVbmNxWWVldU5sZW9zVDJlUGIzSC1ibEVf?oc=5",
-          "pubDate": "Sun, 20 Dec 2026 06:14:07 GMT",
-          "src": "78.ru",
+          "title": "Марат Кулунчаков поздравил работников ФСБ с профессиональным праздником",
+          "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBQenJGTWs3UnlmN1JDb0FES2E2SjVzb1Q1U0ZNaVQtV1pZTktDUkZtRnVjVXdGV0JSYUdSRnI4aS1xdWZVMjkxdG1ZcC11WDhOR2RCa25hZw?oc=5",
+          "pubDate": "Sun, 20 Dec 2026 08:03:00 GMT",
+          "src": "Голос Степи",
           "thumbnail": ""
         },
         {
-          "title": "В Глазове суд назначил обязательные работы мужчине, получившему интимные услуги несовершеннолетней",
-          "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBaMDZFZm5uWVRzS1kyQklrU3c2NV9pZEtISG5kVFhrLVV3VUR3ZEhXUXhyczFpQzgwRkFrQldld29EYWE1SXc?oc=5",
-          "pubDate": "Sun, 20 Dec 2026 06:12:10 GMT",
-          "src": "Жизнь Глазова",
+          "title": "Амурский суд расторг сделку по квартире из‑за недоплаты",
+          "link": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTFBKa2VlUEtOT3VoUWJnZ2FldmwyTDNRcGQxVUpmSThvcUhOSlY2LXdSdmJuM0FkaTRJVTA1X0s2ZjhiYzQ?oc=5",
+          "pubDate": "Sun, 20 Dec 2026 08:00:59 GMT",
+          "src": "ХабИнфо",
           "thumbnail": ""
         },
         {
-          "title": "Два рейса задержали в нижегородском аэропорту утром 20 декабря",
-          "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE01NHRnTkJrNmlZM05zZ0JSNGdvUklLSWNfR3FYYlBFUlhONnBCZWtKWjVxV1hob2hBS2VyTDMzSmpmOXdIVlE?oc=5",
-          "pubDate": "Sun, 20 Dec 2026 05:48:00 GMT",
-          "src": "НИА «Нижний Новгород",
+          "title": "Двое крымчан задержаны за оборот взрывчатки в интересах СБУ",
+          "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFB0NDZPSE5yTjg5SU9XNTY0V3ZvLXozVUZ2OWhUbHUwMkowd01fWmZySk12V0swdzM0VFFlVFBRUmpfdEN4X2V6RW54WXB0Z2vSAUtBVV95cUxOZmc2SFJSWDVvUlZYUDVUS3Q2WUdwbGo0cW1QUnVGS1dhVl9fbU52M3lsQnBwODBvVjBmNHFRLXhmYXFDS0JXRnVVOWc?oc=5",
+          "pubDate": "Sun, 20 Dec 2026 08:00:00 GMT",
+          "src": "Интерфакс",
           "thumbnail": ""
         },
         {
-          "title": "Губернатор Ставрополья поздравил сотрудников ФСБ с профессиональным праздником",
-          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQWExPa3ZKMlpYZ1k0NWxuaFFvdFpfSjVaSHBEYnpRbVZkUlJUYTQtUWpiV2JESlVTeTU0VzZVd2dXanZVS1E1dzJjUGsyamhzMDdkc3lxVDI4V3cyaENsVHFpck5WSjZnWlpYdHU2VzZWSUlNcEJtNVVITE9zRjdxTTJOVkkwa2wzcjYyYzRZMVNzZEhwWmlkN0RoSHF2Wmh1U2M2WjZaZUk?oc=5",
-          "pubDate": "Sun, 20 Dec 2026 05:47:53 GMT",
-          "src": "Своё ТВ",
+          "title": "Глава Ногайского района поздравил сотрудников ФСБ с профессиональным праздником",
+          "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5JUFMxdzBLbHRFUWV2NlhtOVJGMHJOQmx3UkRnREg2aFk2SXM4REtfN0kxMldIVU5UdjV5ZmpjY3BLejd4WTExdk82cGJwNUNtVDdBOGsydw?oc=5",
+          "pubDate": "Sun, 20 Dec 2026 07:57:50 GMT",
+          "src": "Голос Степи",
           "thumbnail": ""
         },
         {
-          "title": "Московский метрополитен подал в суд на сотрудника после столкновения поездов",
-          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPZVZEZzNxRGxEaUtsbkFiMENKRmVCWG9EUUZoVVJDSmRxZHdGSnhPLVB5ZEdQUDhZZjRqQ095V2p1LWRIaGFwU2NzeGRhYlJiQ01sWE5DMXJJa3dWM2NKYmN6WVJSOXp5UEFIT29Qc1hWWHZUSDdSMWM4Q1kzUjl6Y3NGYmpwQzhtSGdTaFlnNXJRVkt0SjJfcTZOQ1QtQl9UbHI2dlRFc21hWGFjMGlOa3BVS1I1ZGlWRE1Lc2E2d2s0UQ?oc=5",
-          "pubDate": "Sun, 20 Dec 2026 05:46:42 GMT",
-          "src": "InvestFuture",
+          "title": "Суд обязал обеспечить ульяновского студента-сироту жильем - Улпресса",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNTnlmTjRCVVdqQU1BcXNyQXgzdmxMcFlTckQtazZXSFl5c2ttMGhXUE1sZWJPS0lxU1VPVkdodVFwUmNSMW1MZlhJLW5rYU1QaWt1X0duNmlNRWx6d1Zzc0ZobFJuRUhfMWtDVHp4TVZEbWZaN2Jyd0luTjNzWXhZc0dVMXhCeXpTTjRXUzh1S3pFdXVf0gGcAUFVX3lxTE5KVkEyR1ZYSTRKNnFhSnFfQ2FnNThhb05GMUZyMENUNzQ0c0dRMEdFcUFVaTRWZWJkMXVhejQya21rWFZaU08xdXZITlJQNVFFdld4Z0lIUmotQ0wzdmw2Qmx5YU9ZMjJIMGp2eDFfVlVtZXhxSFdiNllJX250aUE4N1RPdEZsc1A2RVFQbUdNNF93QUltUWNmU19hSw?oc=5",
+          "pubDate": "Sun, 20 Dec 2026 07:57:02 GMT",
+          "src": "все новости Ульяновска",
           "thumbnail": ""
         },
         {
-          "title": "Более 600 человек задержали в ходе протестных акций во Франции",
-          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxONUhFVi1JcUNrampoZUk5cHJNeEhzQnNmdHQ0ZEFmaVFKUUt5VjA4T1hCN3ZRbVplYzNDTFZ2VWhEMGpYNjBWV3BoUmtrRVpBd3VBSzlxZkRyT2JqYnMzOWhPNnZjZ3BBT1BFTWxDM28zd3R0TE9mcnR2UXd5MlE5aXVYSjFLMlFUcjRHc3JfbmRRVEdsZzlieHNBcnhDUUZsWjNv?oc=5",
-          "pubDate": "Sun, 20 Dec 2026 05:44:59 GMT",
-          "src": "Газета «Совершенно Секретно",
+          "title": "Бусаргин поздравил работников ФСБ с профессиональным праздником",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPWURaOHpTc3ZObnRabWE5VlJqTHVFMlVnOUFqMGo4NjFpWFJLTHNwcldUZkhwcXVLVGZ6Qzg1d0k3cExlXzhiWDVHbkNyRF9BSnhPLWhGb202WjZWaGYtOUlpY2xJSEc2QWdJd2h6S1VlZWJDV201SXREa3IxbFNZN29keGxnNHFlOG1LNi0xOTBBalcyVHZFRw?oc=5",
+          "pubDate": "Sun, 20 Dec 2026 07:54:16 GMT",
+          "src": "prov-telegraf.ru",
           "thumbnail": ""
         },
         {
-          "title": "Мэр Ставрополя поздравил работников госбезопасности с Днем ��СБ России",
-          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQV2FNdVJYVjdjTHJQa3YtN3MzSlNENjJMWVJ0Mm80a0xLMjFiTndEajhhWjhqYVNtcjlPMEhoVVpnNl9aOExBMFNXckFkVnZIeW4tcDRWcTh6cnJTWnpQb1BHZjJqbTRXLTdDdDZXdUFYbGV2Qm5YM1pfRmdwNHNrYTNCWjNyRkpWVkVaY0FmRk5zOHpMZGF4c09ydkxDd0V5SFJSM0pR?oc=5",
-          "pubDate": "Sun, 20 Dec 2026 05:44:43 GMT",
-          "src": "Вечерний Ставрополь",
+          "title": "От ВЧК до ФСБ: история Дня работника органов безопасности России",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNZTlBNzJXQ2dFMkFxNU9RLVJFLVhIX285eldvU0k4dV9ldEdVQ1FwemxGLTJ2U2RPSUlpWU1YVjlRUE9VeHNQZ3E5ZFpGLUlkNDA5MTRwTkEwOFFkTGcwN3pvb1ZMYjl2WGx6U1htU3V4Rk85T1pmMWVvNS15VV9faXlVZW5INGVHNTYwZG5nOWthUjRDMmc?oc=5",
+          "pubDate": "Sun, 20 Dec 2026 07:52:54 GMT",
+          "src": "Этномедиахолдинг \"Дагестан\"",
           "thumbnail": ""
         },
         {
-          "title": "Путин поздравил сотрудников ФСБ с праздником и пожелал здоровья им и их близким",
-          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNNmJWLW4xRkJ0ekF5emFXb0J1T19jS3VZYlQ4MUkxc1g4UzkwVkVYVW5tMTU2aXFyMU5ib3F5Q2NFVGZLOHdCNF9HcmduTFVyRklwd3lVMEVwbFZaTm56ejBIaGdRQi0yRmViVEQxemZZV3JNRGxpV2l4MjlNRXRkZmZTZVFxY3k2Rmk2d0dFdW9FckxiWUd3emxkLWk5emE2eWFLOGlQb3B5dW9jcjFjNWlfaHZ0b1lzUzdJbXkwZWVYUQ?oc=5",
-          "pubDate": "Sun, 20 Dec 2026 05:37:45 GMT",
-          "src": "Мойка78.ру",
+          "title": "ФСБ задержала двух агентов украинской спецслужбы в Крыму",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQcjlUWUp5YUxrOFFBRV9kTHVPVnZXQ3lyYVFnZm1heGNldllZOWQ5YXBYSnQ1TnQ3UWllMnAwV3ZCdmtLdWQwV0FQR3BkcElPaDJENkU3MDg4cjRTV2JBUWpNa3ZUVEswS3cwV1ZoSExvdjRaeUw3aG15eWZ0NXgyZUtyOUlXTGxjM0ZCcndweXhoYmZ3bHV5TENXTDBCUdIBogFBVV95cUxPMmJNS3FTa28wTzltTi1HQXYyOWRhUFZKYlJfOGdJei1WTFd4UmZkLVNYS2lhUy1HOG9HSWJjeEdEWVJoX1dnWDdWRlE4ZEtGazA1RUQ2NW1jWXVxQVJmWHY0VEJBYUprckRiaGhsLXlpZXNJaEFkdWN3VGwxclRSVDRtQXI2UV9wbUNKazJEMlFHc3B5VWpnRHhQdFkxMGRKUXc?oc=5",
+          "pubDate": "Sun, 20 Dec 2026 07:47:00 GMT",
+          "src": "EADaily",
           "thumbnail": ""
         },
         {
-          "title": "В Лесосибирске суд обязал Социальный фонд выплатить пособие супруге участника СВО",
-          "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1wME9NSE91Yy11enBjZ1BuTlF3WERwaFlOQkxyWUpSZm5tQjFNTkhTU3V5ekZGd1JIVGlaV2hmSk56RWl2WE02SThsTEZOQdIBU0FVX3lxTE5UanlhcDZXbkpJZ1NsUE1pWHlQR20zX2gxVjh4dzhpOTVOTnhpeDItVEdUaVZSNUEwUWtSYzVETTdLNkVNelJOeER2RmhIc0JfWW1N?oc=5",
-          "pubDate": "Sun, 20 Dec 2026 05:20:26 GMT",
-          "src": "Красраб!",
+          "title": "Малофеев предложил реформировать ФСБ РФ и создать экономическую спецслужбу",
+          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPRlhKMk1DTDlXU1k2VWFqUEw3d3JZelp3WDdkbjJnLVNBRUFlMXRTbDM5RWdEejJlNk1sTHpSTmdDMHp3aWJ3WmpPQUNva2J4SWNYOW5kQUIzaVlacms0RWU0NmQxNEQ0U2NzYnJOOGhobUF0S3lYM1lwemJvYWtHYU5nWQ?oc=5",
+          "pubDate": "Sun, 20 Dec 2026 07:46:18 GMT",
+          "src": "https://jurisora.ru/",
           "thumbnail": ""
         },
         {
-          "title": "«Полный автопилот» оказался не таким уж полным. Суд встал на сторону обвинителей",
-          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNWTB5TkdQWTN4aWxhcVBjcW8zempCM0Y0cHJaQ3k2QTFKQThkMkpGa0VkZDhZWU1tQzA4WkU3YklKYzhmMVlKLXVCN2U1c3FiM05BMWFiam1hYlRLUjZnVko0amE3OEp2OU9lMGJpdjVuaEhfNDFLMnUxVFlLTjNKZjFpUkFWZTh3MzNaUzBpUGx4by1kN3UxWWlaVS00akJaeC10Z3Z4YW5FMXgxalhHai10NDdCMkQzVVhvQ9IBwgFBVV95cUxQOGN5LVIyX2laY01tNzFLeTlIcTV4WW56a3RadnhUUkZGbzdnLU5NVV9iWENiLS0tUkFqdllEemVhTEIzaG9BTDU2NHMyVG43dnVHOFZ1TUc2UHB4Z19KazROZTdabi1OWHVtZWFhS3h6NWx6UmszT1dNUHo2bEJreHVGVG1FcmJjalpJSTZFa19LSkV1aWJmZkxmX3hoQ09lTUtNckM2U1I4VmlvZkU1b3FpYmdSQ2xmeVNkQllIdklGZw?oc=5",
-          "pubDate": "Sun, 20 Dec 2026 05:16:00 GMT",
-          "src": "iXBT.com",
+          "title": "Белгородец, выскочивший из авто перед гаишниками, выдал себя бегством. Происшествия Белгорода",
+          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1NOUFwUnhqZXdoQ053QWpVcXdNVzlMMWt4RWRvUU9hLW1hNmhsemRPTDZmV0VMb3VZYTBGWjJHWEhydXd6clZ6dzBzSnA3SGJnM25BQzJueUc3aDBfUF9F?oc=5",
+          "pubDate": "Sun, 20 Dec 2026 07:37:00 GMT",
+          "src": "belpressa.ru",
           "thumbnail": ""
         },
         {
-          "title": "ФСБ: защита телефона особенно важна на фоне роста числа киберпреступлений",
-          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOSmtVMWRfUFBKWmZmdmwwNEtBc3J1QkkzSkhjQmJ2MjlDMnd6YlJGZEgxNVJfTUl4UHhGT19HMlBQUDhtUXFIWDdIeFJOTXg4aWtPSUI3S0p6RkJCa2FscHp3RlNlOUdiOFRtVGtlaDlLbEQyVmc5Q2E0Qlgta0ZRS09yN0FnZGJwTDZZUlMzbnE5UUd4UW1yQVZlc2c0UXdUTy1HOExXOHlZcW1va2pZNzdR?oc=5",
-          "pubDate": "Sun, 20 Dec 2026 05:14:51 GMT",
-          "src": "Общественная служба новостей",
+          "title": "ФСБ задержала в Крыму двух агентов СБУ с компонентами СВУ",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9IclNfUDczcG1lNk1ZMHR4SEhMOWJoQWtQcjE2Rl9RZWVfVUJBcXR1aXpRUWxOTWx1SkhrenV4UjlKZEFxSjloNWdHZlYydTNMT2dGVDJlWW1xNUVodmVvcF9kaV9xQnfSAWxBVV95cUxQZTFoaWJDZHlSUWw0OS02N19QV01MQVhkSGFxalpaYzVXTzhOY2NubzRHOVNTU3NDQUZnYTRfbzVHY1paV1FoNnVlOVJZeUdSXzduMlJCcEl3a3NuWjktTUNrcHRndVUxdkRjVVE?oc=5",
+          "pubDate": "Sun, 20 Dec 2026 07:36:00 GMT",
+          "src": "NEWS.ru",
           "thumbnail": ""
         },
         {
-          "title": "После гибели семи человек в волгоградском военном госпитале возбудили уголовное дело",
-          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQSVZROXlmWFhsM2YyXzZ0ejFHbnN4cEhmcGc3RHg1U0pxaUpnaW5GSDZoNFBNVDJod2VvQVNUeE94dDhsNzVPOWw3eXhmakxVcUFBTTRRX0dsaklMb2tsczR1Vm16RVJ0MVluVnBJVWVnZ21waFd6SC0yQ0xYay1TQ2wxMWFEYXJSZTNXbEMxV19KZHlxMWNVY0VEWmVISTFvT1E1TFZ4bGxVeVRGX1RodXhQLXRyQQ?oc=5",
-          "pubDate": "Sun, 20 Dec 2026 05:13:51 GMT",
-          "src": "78.ru",
+          "title": "В Крыму задержали агентов СБУ с тайниками для диверсий",
+          "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBUWnB1ZERiOW1UOHhKbDVRcjB1XzBMU3dTSFpsbU53T3htejZ3bGtuajE5LXJMVGhVYW9WYmk2VFYzMXdUOFQw?oc=5",
+          "pubDate": "Sun, 20 Dec 2026 07:35:00 GMT",
+          "src": "URA.RU",
           "thumbnail": ""
         }
       ]
     },
     "barnaul": {
       "ОБЩИЕ": [
+        {
+          "title": "МЧС предупреждает: ледовые автомобильные переправы в Алтайском крае ещё не открыты",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxON2FXRnlIcmZNRUZFUXh0REQ5UFJxZFdTWXUxT00zMmxaTERNYVVLVFFDMF9zdFFYbXFCdm5zQjlFT0RqUDk0RG5FclRYYjViWXVMVkxJb2ZFRkExWFZhUEV2VE9odmo3TzdHNS1wQVdaajF2OVVuZzFSNEs1MC0tQUhaNVVMOVV0M0NocTNuNVlwT1hJZVlxUGVJYVBVYkxCOHhOUTQ3XzBJV2szNUFyTG5iWUc?oc=5",
+          "pubDate": "Sun, 20 Dec 2026 08:14:20 GMT",
+          "src": "Вести Алтай",
+          "thumbnail": ""
+        },
+        {
+          "title": "Декабрьский шторм: затяжная магнитная буря накрыла Алтайский край - 20 декабря 2026 | НГС22.ру",
+          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBhUU1IU2t4TTJiY2dkMXFrd2V1SVRXaWk1NkhKSnpXcVg0aHFmcDVINi05T3AwT0UwMXhfcXdfYWZBeEVmM1BWS21VX25IQ0QyNXpmTVliM2RMYnZwb0E?oc=5",
+          "pubDate": "Sun, 20 Dec 2026 07:51:53 GMT",
+          "src": "ngs22.ru",
+          "thumbnail": ""
+        },
+        {
+          "title": "Алтайский край получит 103,53 млн рублей на зарплаты медикам",
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOMWZ6dHFFMVlnSEZ4c1BmU0RHOWJhZUROSnRpdjlpQmdJT29SWGFubk9QWlJMcTdfTElsek5DWnZUVmtqTkl6U01zb05KLVNQbXVJWDY2LVdKZ3lLNDZWSjkteXBlY3JZNjdVMHAxM3pxS0ZZZ3RFanVla25vcGlkbWFKNHVSVjcwZjZ1RlNCLU45bGdUelZMREN3UXRmbWZ5aGQ2Q3dUSWpTLWV1Tklhbk9WNGRXMjdXcWs4eXpJMA?oc=5",
+          "pubDate": "Sun, 20 Dec 2026 07:44:30 GMT",
+          "src": "barnaul-altai.ru",
+          "thumbnail": ""
+        },
+        {
+          "title": "«Снежный десант» отправится в районы Алтайского края 29 января",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOZHg2dVBVcXJxMmRNSnpfUjVWQWQ3b2JoSU5DNlp6eUhVSDUtaERMaTM2LTFrRjhFRTN5MzFfbVJ4cUEyT3RaeUVodlhQREQyWHJuemhERmlWZElERnQ5MFdCTWp1UkFabUp3RlVZLUc0emZHTGU5NGlUTG1jM3M5eUlsOUZUX2lWS3F5MnFlbVBpUHVUTmxlbzlvb0NMUQ?oc=5",
+          "pubDate": "Sun, 20 Dec 2026 07:23:23 GMT",
+          "src": "Наш Бийск",
+          "thumbnail": ""
+        },
+        {
+          "title": "Новогодний маркет локальных брендов «Стильный маркет» проходит в Барнауле",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNbF9uOVdQTkFqQzFLdGN1RVZlM2hIX0FVTXRiSnBIQmJKUjY0SGstUkFhb29uTTdpSkVfLS1iNWNvTHNPeE9jLXlrdG5tSTIwX21JekJ1WUtPSnlLQ3VQajZFbkJ6dkRNdGxYZFFXUUpCaG5qX1N2Znlpc2djV05Sb0E1eU05elhuSll5a2hwLWVLSW93VDRjUi1hUQ?oc=5",
+          "pubDate": "Sun, 20 Dec 2026 07:19:00 GMT",
+          "src": "Катунь 24",
+          "thumbnail": ""
+        },
+        {
+          "title": "Прогноз МЧС на 21 декабря: метели в Алтайском крае, в Барнауле до -15",
+          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPRTlrMHFsYzZxODJ2NVN5TGRkWTdvZ3ppTmVsNnRsaE1uYVJnSUNkb0Z2Q3dwa0ZkWXJkSUcyM2FfUDBSaFhTT2VwMk5ZTHZEaHltZnN6N2lMYU1XaTI4ZElobTBvV1Q5Y2V5a2F5TzJmT1Nhai05VDRmZk9sc3Z2N2ZROWdUUmVVenlQU2VHRmlaU2Z3WW1tUDFNbnpVTWJqWURhOU1yNnlrbnpwcTNnR081TnlvQTg?oc=5",
+          "pubDate": "Sun, 20 Dec 2026 07:15:29 GMT",
+          "src": "barnaul-altai.ru",
+          "thumbnail": ""
+        },
+        {
+          "title": "В Алтайском крае детские пособия выплатят досрочно перед Новым годом",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNd3VKQXRTOXA2VFI4d3RfcVJMM2FsYUhVTUxKbEE0Q3JHT3RmMGx4aVV4MXNjbDcwcVBEYkhzeEZVZmdmeGF0Nk9UVC1tc00yUUphM25Bd29NNFFVMUFPQ0d2aXZ6YzVhSXlYeHNSSmJWa3Y0STNZRDhHYWd5Vktqa1ZFNWx4YklFd0JoYWZOSV9haDNqVGxJNmNJWnloajNtbTZzTThoN1ZCekhVUXNFRVZvYTREcWthQlHSAaMBQVVfeXFMTzlscHFzXzVpQ3NHRFFKelFJV3REOTJvVHROTk8zRVRQYlVqWkRWaHBjUy1LZ0Y3b1NzTVlMdGh3azRBaEg4TkhiR3Z6dUV4MnFjX3lxNl92RjdNUTZsTnFSbUp0M0pZc1VUT1BDcFRockc4SzRacFg3S0w2U0VhMU1Yd25kOUozbjROMWxwdnVVNXY1UmplNWZYU2x6d3Y1VUdCMA?oc=5",
+          "pubDate": "Sun, 20 Dec 2026 06:59:25 GMT",
+          "src": "Бийский рабочий",
+          "thumbnail": ""
+        },
+        {
+          "title": "Режим «черного неба» продлили над городами Алтайского края",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPWkhhMVVpTWlJeHZjOTFqTDBGZWMxOGRPZVY5VElma0FlZWE2NHFYS3ExbTZnTEJtYm1VdVp4Rk1LOUtPcDBVUFI1Sjc1TjhnUVNBTHlaMFoyY1h6UzhXT0ZzUXdfWEQxWjU1d2tJZEx2RUZYM2oyNDgyeHF5YUJDQVh5aEJseWF6SmVwNU9vdEJTUlRfdWRWMw?oc=5",
+          "pubDate": "Sun, 20 Dec 2026 06:37:36 GMT",
+          "src": "Алтапресс — новости Барнаула и Алтайского края",
+          "thumbnail": ""
+        },
         {
           "title": "Падел набирает обороты: в Барнауле проходят три турнира Федерации падела России",
           "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQUnIwc2d6cUFnc0FHeGZtRFRxQ25LQUlmV0p4cG8wdV9CeWR4Y2pRQlBycWtQMlBVMXVGX0NYNV9XN21NSGZsX1hUNlB2ODI4OWF4cE1iTUtxRU10TktCZml2bGJNdUREQjNBNnJxVE9PcEc5Z2xibjJsSEZJdXVVUGYta3lmX1NfcEY4YkNSWTE0b1NUWTl6ODg0RkktZ0hCTGVXVkxJcw?oc=5",
@@ -1081,7 +1137,7 @@
           "thumbnail": ""
         },
         {
-          "title": "Рыбаки Алтайского края поделились солидным�� декабрьскими уловами. Фото",
+          "title": "Рыбаки Алтайского края поделились солидными декабрьскими уловами. Фото",
           "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPMHZTekdFSHBPNjRQT3hxUkR0WWJPcExDMnhwLWoyUC1VV0FCRHdqR1pnemxEZXoyY2FoMnRfTEkyX0NVLUFxYzN6OEZvdE5rVDdBc3Uteld3Z3FIMFZiWXdNQ1ZxRjRVR1VLZ0x2V3BkcUtsajRObDBSX21LM1JPVVpzSUdybEF5T2RpTkRRS3VxdE5fT3BQeWtKWUhtejg3azlTNTlpWdIBrAFBVV95cUxPanRySHMxbXphTy1qNWtndmt0THptQVFDaVctWnB1bVpzWXVDTUdNMWRnT0FKU1Zsa3JMcHgxOU95dE4waTQzZjFFR1ExTEkxdy0yeC00eGRoLUNDSzJoS3l3TzZDM1hBblJ6Yk9wTk5teU9ic2FCMXh4UlNDSUV4dmpHcVVFTUZDU0hBUEh5WW12UWRaWjN2TURwbnJ0dC1vNTRfaF9sem5heHUy?oc=5",
           "pubDate": "Sun, 20 Dec 2026 03:23:56 GMT",
           "src": "Толк – новости Барнаула, Алтая и Алтайского края",
@@ -1100,62 +1156,6 @@
           "pubDate": "Sun, 20 Dec 2026 02:33:28 GMT",
           "src": "ngs22.ru",
           "thumbnail": ""
-        },
-        {
-          "title": "Восемь военных из Алтайского края вернулись домой в ходе масштабного обмена пленными",
-          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNNDdXQ1hPdjhLam9pcUQzNTFMNkhvcEFCRl9FTkdxalM4Wm1pNVY2azd2ckxRSXdJNkRCS1FBY3RGYTk4MWxtUkpDb1JZQzlYNm5DOGNndHk4WXgtUlpxUnJfdmpSeVBvVmd0UXRqMmNYLXBDRFp1S0ZGZ29hcVdJb2JNS3JHbG9XUzNPVE1JMmJSdDVseVhLMmFpazlzN2QweFR4a1lSMmlwbWZBWTROZnBqeW83VmfSAUtBVV95cUxQck1QN3JoQjhsWU5uN1I2OFVlVWNsZ2hXOG5qTEI2TTFsaGszcXBUWWRBbDBESDU5OG4yY1AyZ1IwZmJVZ01HdTE3cEk?oc=5",
-          "pubDate": "Sun, 20 Dec 2026 02:28:00 GMT",
-          "src": "Amic.ru",
-          "thumbnail": ""
-        },
-        {
-          "title": "В Барнауле выбрали 24 инициативных проекта для реализации в 2027 году",
-          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPY0VWZXJGUXlWdGJXLXFyRm4xcWhwZE9WZWFRSXdMWGRGU25NR3pCNGhVbjVreERJZnlLZVhDYjJudnZkOHhZdzhKSkVTUFMwZU0tTnlBLTZtS2NrUVR3Q2tPenRCYVNDYXY0WldaUjNMcEdqY0tJWGVNOVl5NnE1UE80bGxjUjYxeHlkcWlycW5HdEd5WWR6MVMxRXJDS29ORWVMQ2VfM0RwN3Nzc3dkbXZHdDZ5SDRJRF8wYnVZbw?oc=5",
-          "pubDate": "Sun, 20 Dec 2026 02:15:31 GMT",
-          "src": "barnaul-altai.ru",
-          "thumbnail": ""
-        },
-        {
-          "title": "Умеренный мороз придет в Барнаул: какой будет погода на неделе с 21 по 25 декабря",
-          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE91dVpUd3g2SEFsV1lVWTZmYnBaM01SQ2dfSUgwU1BPbEJmUmNyWk9OeVFZcXZtaUFjclIzbEt6VVk1Vl95ZGRmUU1MQzZQdDlXMWFtSGdR?oc=5",
-          "pubDate": "Sun, 20 Dec 2026 02:10:00 GMT",
-          "src": "ФедералПресс",
-          "thumbnail": ""
-        },
-        {
-          "title": "Сводка МЧС на 20 декабря: 14 пожаров и 6 ДТП в Алтайском крае",
-          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPX003cFhZTTFLbGxFWlRjX2hMU0U4bVNlS1ZRRDRneHZZWGltdTkwd2MxbFI1bXZyaDQzTHNUZUZ6MWJucFo3eF9VclNaTXp2d2FwdjlROERjV2dSaXU4OERYbVp3QUk4WXNSZ0Y0amM5aVhPQTlGWlk3WUg1aTNvXzZPTmpIb1FXTm1QMktiR2FEaFRlNzNFa3JOVkw4a2tfbFZzU3p0SlRfWGg1Z3lR?oc=5",
-          "pubDate": "Sun, 20 Dec 2026 01:19:41 GMT",
-          "src": "barnaul-altai.ru",
-          "thumbnail": ""
-        },
-        {
-          "title": "В Алтайском крае резко потеплеет 20 декабря. Прогноз погоды",
-          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOSkJBZHBJWHZZbklHNEZWUF8tNk9WclhLa29teVN0RmJGcW1aMzlvS3hTYWFzbzNBRVBXUUtveXVmd3NwZE5mdTVEcjNXTC1VS1FXenZDMHBhbTFmRUZIWk43RVkwdUNWVkZrYzJjeGM0MjBqQTJabmF6MHlyQnh6X2hfb1MtbkczNnR3aS15YTJiX0hr?oc=5",
-          "pubDate": "Sun, 20 Dec 2026 01:10:44 GMT",
-          "src": "Алтапресс — новости Барнаула и Алтайского края",
-          "thumbnail": ""
-        },
-        {
-          "title": "До −23 градусов ночью и солнце днем: какая погода ждет Бийск и Алтайский край 20 декабря",
-          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPTDZubFBONU1TNnRGYTB4NTV1S29RTkVNcG1Jc2NtbGE1aUJxM2pPanZuV2JjdEhUMjdFSGZGbEtTLVpiSEhEbkFyVEFpZzZabks1WkRPc1ZpVENKaGR0YVg2c3BhS1ZEY1lxZ0dGMmlzdVJiWUlpUWFyQUhSeUZFY0I1R0VpYU85Y3BpMnhJbUtsUEJwM2puSS11OV96MmNjRFpwQU9BXzFkeExzWVpCcWllXzVLTWI2LWtmeUNmNm5KSXNod1FqSQ?oc=5",
-          "pubDate": "Sun, 20 Dec 2026 01:05:44 GMT",
-          "src": "Наш Бийск",
-          "thumbnail": ""
-        },
-        {
-          "title": "До -16 градусов ожидается в Алтайском крае 20 декабря",
-          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPY2JPUnJqNlUySnhDdGR1SWJweENESHZFaFVnNUVZZWNvV09oQ0NwcmZ2ZzlqUXoycFRhLVlFX2JocGZXNVpNV0h6MVRKTXd0V2JTNmlqVkVxMl9PQm81SExnTG9mOXgtLUJwam00OU85Q2Fld20ydWtwdlNIalZBNkhmSTM2Q2RzLWdvUW1pNXRvZmJZc0JodE8zTmtFc2Z6bGfSAY4BQVVfeXFMTXNDcnZ4UkpCajdfY3FQUmFxaWxJOGJRRk9wcXJqT01mdmdZTGE3VnI0ekVSNnR0SWNyQkJNM01DVjlRY2d5ZDRrZGdJaFBPVkdxQ2puLVIxZVFhNWdQMGVTVHJFV0R0TUs0T2VQYkxYYzAyX19QWVZXV1FMbWo0MWFpUEhNOWxuRFJxYmhFdw?oc=5",
-          "pubDate": "Sat, 19 Dec 2026 23:36:38 GMT",
-          "src": "Бийский рабочий",
-          "thumbnail": ""
-        },
-        {
-          "title": "Какая погода будет в Алтайском крае 20 декабря и когда похолодание",
-          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNNnhucHJJbWZ1MDc0NEhYYmpHWFpZSXJYNW54czE3ZEdBNjd5dFF4Vm1zc1g5NnpsSXpJU0RqTGdEcG9rdXdHN3RLWGlacm5odFluRFlXcDJ5bEo4QzFpLW9ZdTNhWW13eWlBMVoxVGRWOUJLOWJtUlhIWWdJc2pRejNFcFJXOUp4eW83MGpsSUVBNnA4ZTU3SUVFU1ZwT2RxUkZr0gGoAUFVX3lxTFA1LTdFb0otZFpQOHFoanJVSGRNckpySEpQZkNrRTVOTjdMaHBPM1h1YTlVZnp3Yjl6WXBJVDRhYnlrck1pZm1xM0lNbDI1cTUxeWdMSWFFenhGd0I0RnYwajZjM2hLRnZtWmpSdHJ1Qkt5cC0tV2ZaXzFubFJ4WGh6enJseTBYOU44UndUNjlhblpmeXVWMmFFVmhVZmdOUUN2WElnZUNTdQ?oc=5",
-          "pubDate": "Sat, 19 Dec 2026 23:28:40 GMT",
-          "src": "Толк – новости Барнаула, Алтая и Алтайского края",
-          "thumbnail": ""
         }
       ],
       "ЭКОНОМИКА": [
@@ -1171,13 +1171,6 @@
           "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQYzQ4YS1vMmtxaHZZby1iTVVoUm9FdVRiZV9JOVhXRDJpWDg4bi1Wd3ZxRU5WaHZUaG5VVW9LZWZCVFgxY3d5Q2tFNGc0SXNxeDRPQ1NScFZZdFZ0bk42SVcyZkMtdEZMU3V4NHluYk42UVVPYlpxWGtMbzhod2Q2NzlKbmljTXducmxlM1dYN1UtZmhMN2doX1lsMEVBUWNZc2xEM3dncllHSFhITlQ4RFcyekUwdw?oc=5",
           "pubDate": "Sat, 19 Dec 2026 02:50:00 GMT",
           "src": "Алтапресс — новости Барнаула и Алтайского края",
-          "thumbnail": ""
-        },
-        {
-          "title": "Единственная в Барнаул кофейня Green House закрывается с января 2027",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQazN6NTBOT2ZEZ29DbHRFNUtfZ3QwS3d0SmJfeHlTRndLY0xwMDVveXR1VWtkZndMRVR5dkY4MF8weXFQcWhPLUIySVN1S0xTVFlRUDBSN1puUFIzbUNxZlpNdExkRlFOZXpPY3BtS3FYQzBhSGRZcnYtM0JvY1ZTbWZJTWJQLWFIQXhkMkxSOGt4Y0Y4Q1VQTGpORGFvQ3NHT3JiQkJId9IBrAFBVV95cUxNY2FrQ0piZmxYeUpmVzdIWnpRbVJ0bTVCX25mYVFhWmJzdTFBVklrUUNsZUdqd2dwMXZqU1RfR1BFMkhQVTJZZUYxek9pVEVJU0YyTjNsT2p4dUdxWDJ2Tm8tZV9Db0RGTmQzUDBxdUk2Qkh5bWNfc1NhTzVLZm1PRHFDRDFFdDMySWlELVFEeHJqNUh0QnI1WERZVE4yRjRRdndrODZVenVTdHpL?oc=5",
-          "pubDate": "Sat, 19 Dec 2026 01:42:48 GMT",
-          "src": "Толк – новости Барнаула, Алтая и Алтайского края",
           "thumbnail": ""
         },
         {
@@ -1251,7 +1244,7 @@
           "thumbnail": ""
         },
         {
-          "title": "Центр «Мой бизне��» завершил курс для начинающих предпринимателей",
+          "title": "Центр «Мой бизнес» завершил курс для начинающих предпринимателей",
           "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNVEE3Wmx5QzRGSUIxZnRuMUJoNjBmVEVIUVByTDJpaG43X0dmTS1PUklfLTFHUlJ5WFU0M3dTSFpnWGhoRWZIVklGTnZadUpSNFMxY216Z3ItQ0FraUE2ZHZOSWZIYTVPdDlmMDNZWTFXdmQzenkwdXVLOGtKQmg3NzBtMHdDanBTdjgtanoyandGWUp5WnF5UkdfZWRfaFZEUUtmTkM4bDhPNmtWN2hfdlBiYzd4dzljbWlfbUIzZDI?oc=5",
           "pubDate": "Fri, 11 Dec 2026 08:00:00 GMT",
           "src": "barnaul-altai.ru",
@@ -1262,6 +1255,13 @@
           "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5LV0tGN0tQdGZ5ZUYtQmxaTUh4alNVbXB2SE9JZkI0TzRRdE93bGpGTlE2WUI1eDhHZGhFWWkzUE5JREozeTEwdGFDVQ?oc=5",
           "pubDate": "Fri, 11 Dec 2026 08:00:00 GMT",
           "src": "Банкфакс",
+          "thumbnail": ""
+        },
+        {
+          "title": "Дошумелись. Барнаульцы добились приостановки работы дарктстора в многоэтажке Барнаула",
+          "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1DaU5RdUhtVUJnMVducWtzaG1QdkllTHFpaWxNNmJVMl9MVTZHbndlNDdpa21EaGFuVm54YS1VQzU1Wi1nRFBLbVFreUxmckE?oc=5",
+          "pubDate": "Fri, 11 Dec 2026 04:59:30 GMT",
+          "src": "Алтайская недвижимость",
           "thumbnail": ""
         }
       ],
@@ -1291,7 +1291,7 @@
           "title": "В Барнауле мужчина угрожал винтовкой посетителям гипермаркета",
           "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQZUlCcW1EbjlTNnMtSmVsODBKcnZpdWxtMzlIcHQ1dGNGRV9lUFBJZC1RSU5QeGZvNy0wQmlBZU5wWkhYZm5ZR3QwLU12cjhNbU1RSFd0S0lqYzFVd0RFbUpBZVJidFVKSUZTdVRfbjltS3lYeVhIM0JYb2ZTMzNOc3JkRkpRQmxQbDAxVktHSGNCV3F1VUxXaFlMQ0M5QW1wUkZabGxMSdIBS0FVX3lxTFA2SHZULUI0TGl6MXhQZTlYVFdyT3lWYzFlTDZRTEVXZG1nUXpNOXhwM3dRSHZYOUxyODFNQUZaNTFUcnVDTFRIQWVoWQ?oc=5",
           "pubDate": "Sat, 19 Dec 2026 08:35:00 GMT",
-          "src": "Амител",
+          "src": "Amic.ru",
           "thumbnail": ""
         },
         {
@@ -1323,7 +1323,7 @@
           "thumbnail": ""
         },
         {
-          "title": "Крановщица из Барнаул�� отсудила 15 тыс. у завода за отказ из-за красоты",
+          "title": "Крановщица из Барнаула отсудила 15 тыс. у завода за отказ из-за красоты",
           "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNeEV0RjU3MUdsdnlTQm1HXzdJUDd6Z0kydGEzUnAxNTBXbE56NW80MFZnbExrWFAyM1FiNWZ3Z0ozN0JjUWliZFBPcXpKV3JGQkJsVWVyREdQZEZkMktjS0QydUl5QWtnM21QOXpqZGVENWx4NkNyWXEyenM3cjhlaWhnSko?oc=5",
           "pubDate": "Fri, 18 Dec 2026 12:43:25 GMT",
           "src": "https://jurisora.ru/",
@@ -1341,6 +1341,13 @@
           "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQenlTQ09JQlN4WjdaVnVQZzM4NFpXbWNpVnh3WmYzV0ZQa1BRVW1weUVZRkR3SzlPeXhUNVZLd0hoQVU1M3dwMm9nRkxla2VSLTRQR2J3NmQ3dnFqTkFRWm9TcFBVVXRTU2c3Ml9XeHlfMmV5S3I2Q0dlSGxmTVFQMEJ4SGVram5ORUdaNFhNbVhIVE1icjRBNEZXbmhVVDNHQUNwOXJfX2VFQkJLdnlwcmRCSW5kYTEtU0xBQ3dBMG9LQWhvUlcwa3NTaTBPSlBqdGMxQWlXbGRVamxMVlE?oc=5",
           "pubDate": "Fri, 18 Dec 2026 11:49:15 GMT",
           "src": "barnaul-altai.ru",
+          "thumbnail": ""
+        },
+        {
+          "title": "Семья ошибочно обвиненного по делу барнаульского маньяка обжалует выплату",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNcGJEbHJMQ3JPMTFyTkNEZG1oeC0wUW0weDU4cmZMd0VKUlBnbThmMTdKejQzSHVGYnVYcnhwbjBrbi1CeFFtcUdkc19UaWxuYlMtWkJoYWRmTkNBRVp5MFNaMGVGMXVxV2JIYlBNM21US0JBZnVucnpmdWlpNFN3eXVzTHBRYlZIal9EaFlrOEtNdk1EakRPZEotSXJVc0lrMGpHd2hKV1Voc2pCbS1Hd9IBtgFBVV95cUxOZ3JUdFowYjJRNFRrUnNBZzFPZW1XWEh2V3dEYUJWaHU1YURrbzduQTlLYktoNDRoWk1wakNmblhERGlmMUtxUzVWSmVCMnhxT0VDWGhpNV9GV2tZMlpBOHRyWWhyLXFNV3B2NFpvZmtVVlhLajQtcFB6MUt6dndFcFhkTWZpYmRJdHU0YWM1c0ZiVmIwbVBhUkxNaktBMmJUUHFIZER2Rm5lcE9YVGNObWktWDdEUQ?oc=5",
+          "pubDate": "Fri, 18 Dec 2026 08:19:22 GMT",
+          "src": "Толк – новости Барнаула, Алтая и Алтайского края",
           "thumbnail": ""
         },
         {
@@ -1362,13 +1369,6 @@
           "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQWnFLOWJXeEIzWnZzeUI3UlZiblRkbldCZkFrS19maFV2c0RWTW12R2M3Qnh0VUNKa2dZU0xPYlVtQ1JXc1p4QU1tNE9Ia2RYN2QtN3JkZlRZWTdJY1I2TUZFalpUaTNkam5oZkpWZ2FhYktyd3NDOFpCcVB4MktOYWVGY2JHRGZ1T2d6dDBRZVRqcVM2MDUzUVBjcGRWVzl2N2xDa0pGeVV3UEx1eGFpQXNJcV9HWGR3V2dZb9IBwgFBVV95cUxQUlM3amsycGFjbm9JY1JvOEZDekh0QmE3b1dORlRsXzRYRnhVeEZJZEhteGRnSFlrWnlQaUZKWVFpb29nWUN3eGhOQUNaSE1xS0hyVDJ5OU1TdnVGTnEtLWxfai1QVXhsa1AwbmZxWE5BalVKVXhpTVFpSmQ2eWhIcVNONnZpbTVCWUp1d2RSWWl6Y1F0OENxbkNBUVpoejRQTTNVbHlBd1dOV2J4QnNBZzluc3UzZnhJQXhvV0o4YnBnQQ?oc=5",
           "pubDate": "Fri, 18 Dec 2026 06:42:09 GMT",
           "src": "Толк – новости Барнаула, Алтая и Алтайского края",
-          "thumbnail": ""
-        },
-        {
-          "title": "В Барнауле иностранный студент поджег заправку, а прохожий помог его задержать",
-          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQajgtVDBpVkJqdnZvUEI4bmVrdUl3dEcxN3lzSXp4dng4QzFuejk2QVFlSEdYTUgtSnBiLXlHMTRRdmw2YTlGa3Vtand2Ykt0cHZTalpmMkJ5a0VrUmJZMndmSlY5d1d0Ynd1M0g3bDVOMzBzbGtkSG9hQVM3Tmc1ODF2ems2V1NLN3hSYk9PRlpmY0EtcjJTazNaWHAxeklka0lqM1VsajBZYlF0MEZ2dtIBS0FVX3lxTE43eTVxaFkzTEdQMkZteXY1LW05VUJ1NnQwSHRiQmpEd0Z4NFpzb3dNWVlYMlVoU3dJWmpCOWNZQ0R5czJDUW9ZUjBhaw?oc=5",
-          "pubDate": "Fri, 18 Dec 2026 06:42:00 GMT",
-          "src": "Amic.ru",
           "thumbnail": ""
         }
       ]
